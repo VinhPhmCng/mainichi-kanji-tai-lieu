@@ -38,7 +38,7 @@ Các tính năng trong Mainichi Kanji được giữ ở mức đơn giản nh�
 
 Những tính năng như
 - audio cách đọc kanji, từ vựng
-- GIF cách viết kanji theo quy tắc nét
+- cách viết kanji theo quy tắc nét
 - gửi thông báo khi có thẻ ôn tập
 - AI hỗ trợ học tập
 
@@ -53,4 +53,4 @@ Về cái thứ ba, nếu bạn vào trang cá nhân sau khi ôn tập xong, b�
 
 Còn AI hỗ trợ học tập thì tôi... không có comment.
 
-**Mấu chốt** ở đây là các tính năng trên đều được tôi coi là những "tiện lợi có sẵn", không có tác động tốt, hoặc thậm chí có ảnh hưởng xấu, đối với các bạn học. Ngoài ra, việc tích hợp chúng sẽ tăng chi phí sử dụng của người dùng.
+**Mấu chốt** ở đây là những tính năng tôi coi là "tiện lợi có sẵn", không có tác động tốt, hay thậm chí có ảnh hưởng đến các bạn học sẽ không được tích hợp. Ngoài ra, việc tích hợp chúng sẽ tăng chi phí sử dụng của người dùng nói chung, tạo bất lợi cho những ai không có nhu cầu.
