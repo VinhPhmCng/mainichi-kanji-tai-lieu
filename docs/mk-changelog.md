@@ -1,5 +1,10 @@
 ## Các cập nhật của website Mainichi Kanji
 
+#### 03/12/2026
+
+- Cải thiện front page và authentication flow
+- Cập nhật nội dung của một số thẻ.
+
 #### 27/11/2026
 
 - Tính năng: Trực quan hóa tiến độ học tập với ASCII art
