@@ -19,7 +19,7 @@
 
 ### Cách sử dụng
 
-- Tạo thói quen đăng nhập hằng ngày. Học khi có thẻ học. Ôn tập khi có thẻ ôn tập.
+- Tạo thói quen học tập hằng ngày. Học khi có thẻ học. Ôn tập khi có thẻ ôn tập.
 - Học song song với một giáo trình sơ cấp như Minna no Nihongo, Genki, v.v.
 
 
