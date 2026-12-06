@@ -9,6 +9,12 @@
     - nội dung thư là gì cũng được,
     - gửi tới địa chỉ email contact@mainichikanji.org,
     - và làm theo các bước hướng dẫn trong thư phản hồi.
+- Người dùng là người có hoàn cảnh khó khăn hay thuộc hộ nghèo được miễn phí **toàn bộ**. Để áp dụng, bạn hãy:
+    - sử dụng địa chỉ email đã đăng ký tài khoản Mainichi Kanji,
+    - soạn thư với tiêu đề "Hoàn cảnh khó khăn",
+    - nội dung thư là gì cũng được,
+    - gửi tới địa chỉ email contact@mainichikanji.org,
+    - và làm theo các bước hướng dẫn trong thư phản hồi.
 
 #### Lựa chọn & điều kiện mở khóa
 
