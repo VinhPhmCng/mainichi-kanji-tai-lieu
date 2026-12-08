@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: お母さん、～か月、行く
+- Từ vựng cấp thấp: お母さん、～か月、行く
 
-- Từ vựng cấp SRS cao: 事故、息子、荷物
+- Từ vựng cấp cao: 事故、息子、荷物
 
 - Từ vựng không có trong Mainichi Kanji: 山田
 

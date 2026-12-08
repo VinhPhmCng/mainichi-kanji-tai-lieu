@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 食事、台風、朝日
+- Từ vựng cấp thấp: 食事、台風、朝日
 
-- Từ vựng cấp SRS cao: 暫く、感謝、濡れる
+- Từ vựng cấp cao: 暫く、感謝、濡れる
 
 - Từ vựng không có trong Mainichi Kanji:
     - 洞窟、コウモリ・蝙蝠、やがて・軈て

@@ -2,8 +2,8 @@
 
 #### Thông tin cơ bản
 
-- Đối với tài khoản đã xác minh email, các thẻ từ cấp 1 **đến cấp 10** là miễn phí (SRS, thêm nghĩa, thêm ghi chú).
-- Đối với các bạn học sinh, sinh viên, các thẻ từ cấp 1 **đến cấp 20** là miễn phí (SRS, thêm nghĩa, thêm ghi chú), và các cấp mất phí được **giảm giá**. Để áp dụng, bạn hãy:
+- Các cấp từ **1 đến 10** là miễn phí.
+- Đối với các bạn học sinh, sinh viên, các cấp từ **1 đến 20** là miễn phí, và các cấp mất phí được **giảm giá**. Để áp dụng, bạn hãy:
     - sử dụng địa chỉ email đã đăng ký tài khoản Mainichi Kanji,
     - soạn thư với tiêu đề "HSSV",
     - nội dung thư là gì cũng được,
@@ -19,6 +19,6 @@
 #### Lựa chọn & điều kiện mở khóa
 
 - Hiện tại, Mainichi Kanji chỉ cung cấp duy nhất một lựa chọn mở khóa ー "Mở khóa SRS, thêm nghĩa, và thêm ghi chú cho 5 cấp tiếp theo" với giá là **20.000đ** cho học sinh, sinh viên và **30.000đ** cho các trường hợp khác.
-- Khi bạn đạt đến cấp 10 của SRS, Mainichi Kanji sẽ hiển thị cho bạn dialog để mở khóa 5 cấp tiếp theo (tương tự khi bạn đạt đến cấp 15, 20, 25, ...). 
+- Khi bạn đạt đến cấp 10, Mainichi Kanji sẽ hiển thị cho bạn dialog để mở khóa 5 cấp tiếp theo (tương tự khi bạn đạt đến cấp 15, 20, 25, ...). 
 
 ![mo-khoa-01](/_media/mo-khoa-01.png)

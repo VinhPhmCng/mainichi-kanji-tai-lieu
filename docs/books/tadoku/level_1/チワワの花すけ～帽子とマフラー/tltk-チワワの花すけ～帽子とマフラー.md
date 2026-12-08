@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 白、目、男、見る
+- Từ vựng cấp thấp: 白、目、男、見る
 
-- Từ vựng cấp SRS cao: 踊る、眠い、帽子
+- Từ vựng cấp cao: 踊る、眠い、帽子
 
 - Cấp khuyến khích đọc: 5+
 

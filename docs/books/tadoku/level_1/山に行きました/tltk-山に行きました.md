@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 犬、行く、月
+- Từ vựng cấp thấp: 犬、行く、月
 
-- Từ vựng cấp SRS cao: 怖い、湖、綺麗
+- Từ vựng cấp cao: 怖い、湖、綺麗
 
 - Cấp khuyến khích đọc: 3+
 

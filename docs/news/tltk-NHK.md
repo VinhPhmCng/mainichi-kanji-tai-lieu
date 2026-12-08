@@ -26,4 +26,4 @@ Bản quyền: [NHK](https://www.web.nhk/)
 
 [NHKニュース](https://news.web.nhk/newsweb) là trang web chính của NHK. Website này không còn được coi là dành cho người học tiếng Nhật, mà là cho người biết tiếng Nhật, với các bài viết chi tiết và đa dạng về cả chủ đề, câu từ, và ngữ pháp.
 
-Đây là nơi bạn có thể thử thách bản thân với những văn bản trung cấp trở lên và có độ dài. Nếu bạn đọc báo một cách thường xuyên, tôi đảm bảo bạn sẽ có được sự tiến bộ về từ vựng và ngữ pháp nhanh đến chóng mặt. Vậy nên, tôi khuyến khích các bạn học cấp SRS 50+ dần dần làm quen với việc đọc báo, nếu bạn có hứng thú.
+Đây là nơi bạn có thể thử thách bản thân với những văn bản trung cấp trở lên và có độ dài. Nếu bạn đọc báo một cách thường xuyên, tôi đảm bảo bạn sẽ có được sự tiến bộ về từ vựng và ngữ pháp nhanh đến chóng mặt. Vậy nên, tôi khuyến khích các bạn học cấp 50+ dần dần làm quen với việc đọc báo, nếu bạn có hứng thú.

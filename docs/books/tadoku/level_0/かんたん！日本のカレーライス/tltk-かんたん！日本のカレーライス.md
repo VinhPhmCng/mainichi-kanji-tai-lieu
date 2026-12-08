@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 入れる、日本、水、火
+- Từ vựng cấp thấp: 入れる、日本、水、火
 
-- Từ vựng cấp SRS cao: 野菜、煮る
+- Từ vựng cấp cao: 野菜、煮る
 
 - Từ vựng thú vị không có trong Mainichi Kanji: 福神漬け
 

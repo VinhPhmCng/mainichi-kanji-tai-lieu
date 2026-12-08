@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 古い、上、下さい
+- Từ vựng cấp thấp: 古い、上、下さい
 
-- Từ vựng cấp SRS cao: 僕、蝶々
+- Từ vựng cấp cao: 僕、蝶々
 
 - Từ vựng thú vị không có trong Mainichi Kanji: 目黒川、桜餅
 

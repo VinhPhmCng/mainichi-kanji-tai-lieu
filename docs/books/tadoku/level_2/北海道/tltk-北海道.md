@@ -8,9 +8,9 @@ Bản quyền: [tadoku.org - NPO多言語多読](https://tadoku.org/japanese/)
 
 - Sách có furigana trên kanji.
 
-- Từ vựng cấp SRS thấp: 名前、冬、毎年
+- Từ vựng cấp thấp: 名前、冬、毎年
 
-- Từ vựng cấp SRS cao: 野菜、降水量、競技
+- Từ vựng cấp cao: 野菜、降水量、競技
 
 - Từ vựng không có trong Mainichi Kanji:
     - 流氷、大志

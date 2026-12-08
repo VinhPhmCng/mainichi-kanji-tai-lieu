@@ -4,7 +4,7 @@ Bài viết này dành cho các bạn học đã sử dụng Mainichi Kanji đư
 
 ### Về giáo trình
 
-Dưới đây là một vài đoạn note tôi viết trong quá trình soạn giáo trình 70 cấp SRS gồm hơn 7000 thẻ của Mainichi Kanji.
+Dưới đây là một vài đoạn note tôi viết trong quá trình soạn giáo trình 70 cấp gồm hơn 7000 thẻ của Mainichi Kanji.
 
 #### Cách xếp kanji
 

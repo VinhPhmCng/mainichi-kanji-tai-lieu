@@ -47,7 +47,7 @@
 
 ?> Sau lần ôn tập thứ 10, thẻ đã "cháy".
 
-#### Điều kiện lên cấp của SRS
+#### Điều kiện lên cấp
 
 - Sau khi tất cả các thẻ của cấp **n** đã được ôn tập ít nhất 1 lần, bạn sẽ lên cấp **n + 1**.
 
