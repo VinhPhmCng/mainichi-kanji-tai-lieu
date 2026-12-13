@@ -147,7 +147,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 业,bushu,15,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Gai,
 ⺤,bushu,14,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Cỏ,
 舟,bushu,30,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Xuồng,Thuyền Nhỏ
-𦰩,bushu,23,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Thuốc Lá,
+𦰩,bushu,23,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Hoa Hướng Dương,Hoa
 戈,bushu,7,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Diều,
 皿,bushu,20,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Đĩa,
 艮,bushu,12,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Tốt,
@@ -191,7 +191,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 袁,bushu,22,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Khỉ,
 睘,bushu,41,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Hàng Hiệu,
 𧘇,bushu,17,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Quần Áo,
-复,bushu,23,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Đói,
+复,bushu,23,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Bụng,
 戊,bushu,7,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Diều,
 㑒,bushu,25,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Nông Dân,
 坴,bushu,28,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Đất,
@@ -262,7 +262,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 件,kanji,23,"⺅,牛","見,建",けん,,,けん,けん,Vụ,Kiện
 任,kanji,22,"⺅,王",妊,にん,まか,,にん,"にん, まか",Giao Phó,Nhiệm
 企,kanji,15,"𠆢,止",,き,"くわだ, たくら",,き,"き, くわだ, たくら",Kế Hoạch,"Toan Tính, Âm Mưu"
-伎,kanji,37,"⺅,支",技,き,,,き,き,Kabuki,Ki
+伎,kanji,37,"⺅,支",技,き,,,き,き,Ki,
 伏,kanji,30,"⺅,犬","服,復,福",ふく,ふ,,ふく,"ふく, ふ",Nằm Xuống,Phục
 休,kanji,4,"⺅,木",体,きゅう,やす,,きゅう,"きゅう, やす",Nghỉ,
 会,kanji,7,"𠆢,二,ム","合,回,悔",かい,あ,,かい,"かい, あ",Gặp,Hội
@@ -319,7 +319,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 傘,kanji,65,"𠆢,人,十",,さん,かさ,,かさ,"かさ, さん",Ô,
 備,kanji,37,"⺅,艹,厂,用",,び,そな,,び,"び, そな",Chuẩn Bị,Bị
 催,kanji,52,"⺅,山,隹",,さい,もよお,,さい,"さい, もよお",Tổ Chức,
-傷,kanji,36,"⺅,𠂉,易",,しょう,"きず, いた",,しょう,"しょう, きず, いた",Vết Thương,
+傷,kanji,36,"⺅,𠂉,易",賞,しょう,"きず, いた",,しょう,"しょう, きず, いた",Vết Thương,Thương
 傾,kanji,66,"化,頁",,けい,かたむ,,けい,"けい, かたむ",Nghiêng,Khuynh
 働,kanji,22,"⺅,動",,どう,はたら,,どう,"どう, はたら",Làm Việc,Động
 像,kanji,28,"⺅,象",,ぞう,,,ぞう,ぞう,Tượng,
@@ -515,7 +515,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 喜,kanji,23,"十,豆,口",,き,よろこ,,き,"き, よろこ",Vui Mừng,Hỷ
 喧,kanji,63,"口,宣",,けん,やかま,,けん,"けん, やかま",Ồn Ào,
 喪,kanji,41,"十,口,衣",葬,そう,も,,そう,"そう, も",Tang,
-喫,kanji,33,"口,生,刀,大",契,きつ,の,,きつ,"きつ, の",Ăn Uống,
+喫,kanji,33,"口,生,刀,大",契,きつ,の,,きつ,"きつ, の",Ăn Uống,"Hút Thuốc, Thưởng Thức"
 営,kanji,63,"𭕄,冖,呂",宮,えい,いとな,,えい,"えい, いとな",Điều Hành,Doanh
 嘆,kanji,59,"口,𦰩","炭,探",たん,なげ,,たん,"たん, なげ",Than Thở,Thán
 嘘,kanji,25,"口,虍,业",,,うそ,,うそ,うそ,Lời Nói Dối,
@@ -545,7 +545,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 均,kanji,11,"土,勹,二",,きん,,,きん,きん,Bình Quân,Quân
 坊,kanji,26,"土,方","妨,防,房",ぼう,,,ぼう,ぼう,Sư,
 垂,kanji,35,"工,田","乗,炊",すい,た,,すい,"すい, た",Rủ Xuống,Nhỏ Giọt
-型,kanji,25,"开,刂,土",刑,けい,かた,,けい,"けい, かた",Hình,"Kiểu, Dáng"
+型,kanji,25,"开,刂,土",刑,けい,かた,,けい,"けい, かた",Kiểu,"Hình, Dáng"
 垣,kanji,53,"土,一,旦",,,かき,,かき,かき,Hàng Rào,
 埃,kanji,55,"土,ム,矢",,,ほこり,,ほこり,ほこり,Bụi,
 埋,kanji,55,"土,里",理,まい,"う, うず",,う,"う, うず, まい",Chôn,Mai
@@ -566,7 +566,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 塩,kanji,66,"土,𠂉,口,皿",,えん,しお,,しお,"しお, えん",Muối,Mặn
 塾,kanji,31,"亠,口,子,丸,土",熟,じゅく,,,じゅく,じゅく,Juku,Lớp Học Thêm
 境,kanji,41,"土,立,見","鏡,競",きょう,さかい,,きょう,"きょう, さかい",Ranh Giới,Cảnh
-墓,kanji,35,"莫,土","募,暮,基,模",ぼ,はか,,ぼ,"ぼ, はか",Mộ,
+墓,kanji,35,"莫,土","募,暮,基,模,幕",ぼ,はか,,ぼ,"ぼ, はか",Mộ,
 増,kanji,44,"土,丷,田,日","僧,層,贈,憎",ぞう,"ふ, ま",,ぞう,"ぞう, ふ, ま",Tăng,
 墜,kanji,69,"隊,土",追,つい,,,つい,つい,Rơi,
 墨,kanji,68,"黒,土",,,すみ,,すみ,すみ,Mực,
@@ -728,7 +728,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 常,kanji,23,"𭕄,冖,吊","上,場",じょう,つね,,じょう,"じょう, つね",Luôn Luôn,Thường
 帽,kanji,64,"巾,冒",幅,ぼう,,,ぼう,ぼう,Mũ,Nón
 幅,kanji,64,"巾,一,口,田",帽,,はば,,はば,はば,Chiều Rộng,
-幕,kanji,36,"莫,巾",漠,"まく, ばく",,,まく,"まく, ばく",Màn,"Mạc, Rèm"
+幕,kanji,36,"莫,巾","漠,墓","まく, ばく",,,まく,"まく, ばく",Màn,"Mạc, Rèm"
 幣,kanji,59,"丷,巾,夂",,へい,,,へい,へい,Tiền Tệ,Tệ
 干,kanji,4,干,"千,乾",かん,ほ,,ほ,"ほ, かん",Khô,Can
 平,kanji,5,"干,丷",兵,"へい, びょう","たい, ひら",,へい,"へい, びょう, たい, ひら",Phẳng,Bình
@@ -862,7 +862,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 才,kanji,2,"一,亅,丿","丈,再,災,財",さい,,,さい,さい,Tài Năng,Tài
 打,kanji,33,"扌,丁",,だ,"う, ぶ",,だ,"だ, う, ぶ",Đập,"Đả, Gõ"
 払,kanji,16,"扌,ム",私,,はら,,はら,はら,Trả Tiền,Phủi
-扱,kanji,37,"扌,及","級,吸,汲",,あつか,,あつか,あつか,Xử Lý,Đối Xử
+扱,kanji,37,"扌,及","級,吸,汲",,あつか,,あつか,あつか,Đối Xử,Xử Lý
 批,kanji,42,"扌,比",,ひ,,,ひ,ひ,Phê,
 承,kanji,48,"子,二,水",,しょう,うけたまわ,,しょう,"しょう, うけたまわ",Chấp Nhận,
 技,kanji,39,"扌,支",伎,ぎ,わざ,,ぎ,"ぎ, わざ",Kỹ Năng,Kỹ
@@ -1008,7 +1008,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 曇,kanji,70,"日,雲",,,くも,,くも,くも,Nhiều Mây,
 曖,kanji,54,"日,愛",,あい,,,あい,あい,Mơ Hồ,Ái
 曜,kanji,25,"日,ヨ,隹",,よう,,,よう,よう,Thứ,
-曰,kanji,33,"口,一",,,いわ,,いわ,いわ,Theo Lời,
+曰,kanji,33,"口,一",,,いわ,,いわ,いわ,Theo Lời,Câu Chuyện Đằng Sau
 曲,kanji,17,"口,廾",局,きょく,ま,,きょく,"きょく, ま",Cong,"Khúc, Ca Khúc"
 更,kanji,38,"一,田,メ",,こう,"さら, ふ",,こう,"こう, さら, ふ",Làm Mới,Hơn Nữa
 書,kanji,14,"聿,日",処,しょ,か,,か,"か, しょ",Viết,Thư
@@ -1049,7 +1049,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 染,kanji,29,"氵,九,木",,せん,そ,,せん,"せん, そ",Nhuộm,Nhiễm
 柔,kanji,51,"矛,木",,じゅう,やわ,,じゅう,"じゅう, やわ",Mềm,Dẻo
 柱,kanji,29,"木,主","注,駐,宙",ちゅう,はしら,,ちゅう,"ちゅう, はしら",Cột,Trụ
-柴,kanji,36,"止,匕,木",紫,さい,しば,,しば,"しば, さい",Củi,
+柴,kanji,36,"止,匕,木","紫,芝",,しば,,しば,しば,Củi,
 柵,kanji,53,"木,冊",,さく,,,さく,さく,Hàng Rào,
 査,kanji,37,"木,且",,さ,,,さ,さ,Điều Tra,Tra
 栄,kanji,46,"𭕄,冖,木",永,えい,さか,,えい,"えい, さか",Vinh Dự,Vinh
@@ -1120,13 +1120,13 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 民,kanji,13,"口,氏",,みん,,,みん,みん,Dân,
 気,kanji,7,"气,メ",器,"き, け",き,,き,"き, け, き",Khí,Tinh Thần
 水,kanji,3,水,,すい,みず,,すい,"すい, みず",Nước,Thủy
-氷,kanji,34,"丶,水",,ひょう,こおり,,こおり,"こおり, ひょう",Băng,
+氷,kanji,34,"丶,水",,ひょう,こおり,,こおり,"こおり, ひょう",Băng,Đá
 永,kanji,28,"丶,水","泳,栄",えい,なが,,えい,"えい, なが",Vĩnh Viễn,Vĩnh
 汁,kanji,35,"氵,十",,じゅう,しる,,じゅう,"じゅう, しる",Nước Cốt,
 求,kanji,13,"一,水,丶",,きゅう,もと,,きゅう,"きゅう, もと",Yêu Cầu,Cầu
 汗,kanji,20,"氵,干",,,あせ,,あせ,あせ,Mồ Hôi,
 汚,kanji,29,"氵,二,勹",,お,"きたな, よご, けが",,お,"お, きたな, よご, けが",Bẩn,Ô
-江,kanji,37,"氵,工",,,え,,え,え,Edo,E
+江,kanji,37,"氵,工",,,え,,え,え,E,
 池,kanji,20,"氵,也","他,地",ち,いけ,,ち,"ち, いけ",Ao,
 汲,kanji,41,"氵,及","級,扱,吸",,く,,く,く,Múc,
 決,kanji,10,"氵,ユ,人","欠,結,潔,傑",けつ,き,,けつ,"けつ, き",Quyết Định,Quyết
@@ -1296,7 +1296,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 用,kanji,11,用,容,よう,もち,,よう,"よう, もち",Tận Dụng,Dụng
 田,kanji,3,田,,でん,た,,でん,"でん, た",Ruộng,Điền
 由,kanji,13,"十,口","遊,誘","ゆう, ゆ",,,ゆう,"ゆう, ゆ",Lý Do,Do
-甲,kanji,35,"田,丨",,こう,か,,こう,"こう, か",Giáp,
+甲,kanji,35,"田,丨",,こう,"か, かぶと",,こう,"こう, か, かぶと",Giáp,
 申,kanji,9,"十,口",,しん,もう,,もう,"もう, しん",Tên Là,
 男,kanji,6,"田,力",,だん,おとこ,,だん,"だん, おとこ",Nam,"Trai, Đàn Ông"
 町,kanji,10,"田,丁",,,まち,,まち,まち,Thị Trấn,
@@ -1400,7 +1400,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 税,kanji,27,"禾,丷,兄",勢,ぜい,,,ぜい,ぜい,Thuế,
 稚,kanji,34,"禾,隹",,ち,,,ち,ち,Trẻ Con,Trĩ
 種,kanji,40,"禾,重",腫,しゅ,たね,,しゅ,"しゅ, たね",Hạt,Chủng
-稲,kanji,20,"禾,⺤,一,日",,,"いね, いな",,いね,"いね, いな",Lúa,
+稲,kanji,20,"禾,⺤,丨,日",,,"いね, いな",,いね,"いね, いな",Lúa,
 稼,kanji,59,"禾,家",,か,かせ,,か,"か, かせ",Kiếm Tiền,
 稽,kanji,68,"禾,犬,旨",,けい,かんが,,けい,"けい, かんが",Luyện Tập,
 稿,kanji,62,"禾,高",,こう,,,こう,こう,Bản Thảo,
@@ -1559,7 +1559,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 腐,kanji,42,"府,肉",,ふ,くさ,,ふ,"ふ, くさ",Thối Rữa,
 腕,kanji,31,"月,宀,夕,卩",,,うで,,うで,うで,Tay,Cánh Tay
 腫,kanji,67,"月,重",種,しゅ,は,,は,"は, しゅ",Sưng,
-腰,kanji,35,"月,要",,よう,こし,,こし,"こし, よう",Hông,
+腰,kanji,35,"月,要",,よう,こし,,こし,"こし, よう",Hông,Lưng Dưới
 腸,kanji,50,"月,易",,ちょう,,,ちょう,ちょう,Ruột,Tràng
 腹,kanji,23,"月,复",,ふく,"はら, なか",,ふく,"ふく, はら, なか",Bụng,
 膚,kanji,69,"虍,胃",,ふ,はだ,,ふ,"ふ, はだ",Da,
@@ -1585,7 +1585,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 良,kanji,12,"丶,艮",量,りょう,"よ, い",,りょう,"りょう, よ, い",Tốt,Lương
 色,kanji,7,色,,"しき, しょく",いろ,,いろ,"いろ, しき, しょく",Màu,Sắc
 芋,kanji,12,"艹,干",,,いも,,いも,いも,Khoai,
-芝,kanji,37,"艹,マ,𠆢",,,しば,,しば,しば,Bãi Cỏ,
+芝,kanji,37,"艹,マ,𠆢",柴,,しば,,しば,しば,Bãi Cỏ,
 花,kanji,6,"艹,化","鼻,華","か, け",はな,,はな,"はな, か, け",Hoa,
 芸,kanji,39,"艹,云",迎,げい,,,げい,げい,Nghệ Thuật,Nghệ
 芽,kanji,49,"艹,牙",,が,め,,め,"め, が",Mầm,Nha
@@ -1610,7 +1610,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 葉,kanji,10,"艹,世,木",,よう,"は, ば",,は,"は, よう, ば",Lá,
 著,kanji,59,"艹,者","箸,貯",ちょ,"いちじる, あらわ",,ちょ,"ちょ, いちじる, あらわ",Đáng Kể,Trứ
 葬,kanji,55,"艹,死,廾",喪,そう,ほうむ,,そう,"そう, ほうむ",Chôn Cất,Táng
-葵,kanji,67,"艹,癶,天",,,"わさび, あおい",,わさび,"わさび, あおい",Wasabi,
+葵,kanji,67,"艹,癶,天",,き,あおい,,あおい,"あおい, き",Hoa,
 蒸,kanji,42,"艹,水,一,灬",,じょう,む,,じょう,"じょう, む",Hấp,
 蓄,kanji,63,"艹,畜",,ちく,たくわ,,ちく,"ちく, たくわ",Tích Trữ,Tích Lũy
 蓋,kanji,67,"艹,去,皿",,,ふた,,ふた,ふた,Vung,Nắp
@@ -1764,7 +1764,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 賊,kanji,32,"貝,戈,十","族,続,俗,属",ぞく,,,ぞく,ぞく,Tặc,
 賑,kanji,30,"貝,辰",,,にぎ,,にぎ,にぎ,Nhộn Nhịp,Náo Nhiệt
 賛,kanji,69,"夫,貝",,さん,,,さん,さん,Tán Thành,Tán
-賞,kanji,30,"𭕄,冖,員",,しょう,,,しょう,しょう,Giải Thưởng,Thưởng
+賞,kanji,30,"𭕄,冖,員",傷,しょう,,,しょう,しょう,Giải Thưởng,Thưởng
 賠,kanji,60,"貝,咅","倍,培",ばい,,,ばい,ばい,Bồi Thường,Bồi
 賢,kanji,53,"臣,又,貝",,けん,かしこ,,けん,"けん, かしこ",Khôn,"Hiền, Thông Minh"
 質,kanji,20,"斤,貝","失,執","しつ, しち",たち,,しつ,"しつ, しち, たち",Chất Lượng,"Chất, Phẩm Chất"
@@ -1942,7 +1942,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 雷,kanji,67,"雨,田",電,らい,かみなり,,らい,"らい, かみなり",Sấm,Lôi
 電,kanji,14,"雨,田,乚","殿,雷",でん,,,でん,でん,Điện,
 需,kanji,40,"雨,而",,じゅ,,,じゅ,じゅ,Nhu Cầu,Nhu
-震,kanji,36,"雨,辰","娠,振",しん,ふる,,しん,"しん, ふる",Rung,
+震,kanji,36,"雨,辰","娠,振",しん,ふる,,しん,"しん, ふる",Rung,Chấn
 霊,kanji,54,"雨,二,业","冷,零,齢",れい,,,れい,れい,Ma,Linh
 霧,kanji,69,"雨,務",,む,きり,,きり,"きり, む",Sương Mù,
 露,kanji,60,"雨,路",,"ろ, ろう",つゆ,,ろ,"ろ, ろう, つゆ",Giọt Sương,Lộ
@@ -1991,7 +1991,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 餓,kanji,57,"食,我",,が,う,,が,"が, う",Đói,
 館,kanji,14,"食,官",,かん,,,かん,かん,Quán,
 首,kanji,7,首,"手,守,殊",しゅ,くび,,くび,"くび, しゅ",Cổ,Thủ
-香,kanji,46,"禾,日",,こう,"かお, か",,こう,"こう, かお, か",Hương,
+香,kanji,46,"禾,日",呑,こう,"かお, か",,こう,"こう, かお, か",Hương,
 馬,kanji,7,馬,,ば,うま,,ば,"ば, うま",Ngựa,Mã
 駄,kanji,46,"馬,太",,"だ, た",,,だ,"だ, た",Dame,"Da, Ta"
 駅,kanji,20,"馬,尸,丶",,えき,,,えき,えき,Ga,
@@ -2040,11 +2040,15 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 撤,kanji,67,"扌,散",,てつ,,,てつ,てつ,Triệt,
 逸,kanji,63,"⻌,免",,いつ,"そ, はぐ",,そ,"そ, はぐ, いつ",Lảng Tránh,"Lạc Đề, Lệch"
 棲,kanji,61,"木,妻",,せい,す,,せい,"せい, す",Sống Ở,
+呑,kanji,62,"天,口",香,どん,の,,の,"の, どん",Uống,Nuốt
+遥,kanji,64,"⻌,⺤,缶",,よう,はる,,はる,"はる, よう",Xa Xôi,Xa Xưa
+忌,kanji,55,"己,心",,き,い,,き,"き, い",Cấm Kỵ,Ngày Giỗ
+恒,kanji,60,"忄,一,旦",,こう,つね,,こう,"こう, つね",Luôn Luôn,Hằng
+賦,kanji,61,"貝,武",,"ふ, ぶ",,,ふ,"ふ, ぶ",Trả Góp,
 ～か国,vocab,12,国,N/A,N/A,N/A,N/A,かこく,かこく,Kakoku,Đếm Nước
 ～か国語,vocab,12,"国,語",N/A,N/A,N/A,N/A,かこくご,かこくご,Kakokugo,Đếm Ngôn Ngữ
 ～か所,vocab,6,所,N/A,N/A,N/A,N/A,かしょ,かしょ,Kasho,Đếm Chỗ
 ～か月,vocab,3,月,N/A,N/A,N/A,N/A,かげつ,かげつ,Kagetsu,Đếm Tháng
-～条,vocab,23,条,N/A,N/A,N/A,N/A,じょう,じょう,Jou,"Điều, Mục"
 ～丁目,vocab,5,"丁,目",N/A,N/A,N/A,N/A,ちょうめ,ちょうめ,Choume,
 ～世,vocab,10,世,N/A,N/A,N/A,N/A,せい,せい,Sei,Đếm Thế Hệ
 ～串,vocab,16,串,N/A,N/A,N/A,N/A,くし,くし,Kushi,Đếm Xiên
@@ -2074,6 +2078,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 ～時半,vocab,13,"時,半",N/A,N/A,N/A,N/A,じはん,じはん,Jihan,Giờ Rưỡi
 ～本,vocab,3,本,N/A,N/A,N/A,N/A,ほん,ほん,Hon,Đếm Vật Thon Dài
 ～札,vocab,33,札,N/A,N/A,N/A,N/A,さつ,さつ,Satsu,Tờ Tiền
+～条,vocab,23,条,N/A,N/A,N/A,N/A,じょう,じょう,Jou,"Điều, Mục"
 ～杯,vocab,18,杯,N/A,N/A,N/A,N/A,はい,はい,Hai,Đếm Cốc
 ～枚,vocab,49,枚,N/A,N/A,N/A,N/A,まい,まい,Mai,"Đếm Tờ, Đếm Vật Phẳng"
 ～柄,vocab,53,柄,N/A,N/A,N/A,N/A,がら,がら,Gara,Hoa Văn
@@ -2122,7 +2127,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 お客さん,vocab,27,客,N/A,N/A,N/A,N/A,おきゃくさん,おきゃくさん,Quý Khách,
 お寺,vocab,18,寺,N/A,N/A,N/A,N/A,おてら,おてら,Chùa,
 お尻,vocab,33,尻,N/A,N/A,N/A,N/A,おしり,おしり,Mông,Đít
-お巡りさん,vocab,37,巡,N/A,N/A,N/A,N/A,おまわりさん,おまわりさん,Chú Cảnh Sát,Cô Cảnh Sát
+お巡りさん,vocab,37,巡,N/A,N/A,N/A,N/A,おまわりさん,おまわりさん,Chú Cảnh Sát,"Cô Cảnh Sát, Chú Công An, Cô Công An"
 お店,vocab,16,店,N/A,N/A,N/A,N/A,おみせ,おみせ,Cửa Hàng,Tiệm
 お手洗い,vocab,27,"手,洗",N/A,N/A,N/A,N/A,おてあらい,おてあらい,Nhà Vệ Sinh,
 お揃い,vocab,64,揃,N/A,N/A,N/A,N/A,おそろい,おそろい,Đồ Đôi,
@@ -2172,6 +2177,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 一人っ子,vocab,2,"一,人,子",N/A,N/A,N/A,N/A,ひとりっこ,ひとりっこ,Con Một,
 一人暮らし,vocab,45,"一,人,暮",N/A,N/A,N/A,N/A,ひとりぐらし,ひとりぐらし,Sống Một Mình,
 一体,vocab,8,"一,体",N/A,N/A,N/A,N/A,いったい,いったい,Ittai,"Quái, Rốt Cuộc"
+一兆,vocab,35,"一,兆",N/A,N/A,N/A,N/A,いっちょう,いっちょう,Một Nghìn Tỷ,Nghìn Tỷ
 一千,vocab,1,"一,千",N/A,N/A,N/A,N/A,いっせん,いっせん,Một Nghìn,Nghìn
 一口,vocab,1,"一,口",N/A,N/A,N/A,N/A,ひとくち,ひとくち,Một Miếng,Một Lời
 一家,vocab,12,"一,家",N/A,N/A,N/A,N/A,いっか,いっか,Gia Đình,Nhà
@@ -2362,7 +2368,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 乾杯,vocab,18,"乾,杯",N/A,N/A,N/A,N/A,かんぱい,かんぱい,Kanpai,Cạn Ly
 乾燥,vocab,70,"乾,燥",N/A,N/A,N/A,N/A,かんそう,かんそう,Khô,
 亀,vocab,4,亀,N/A,N/A,N/A,N/A,かめ,かめ,Rùa,
-亀仙人,vocab,4,"亀,仙,人",N/A,N/A,N/A,N/A,かめせんにん,かめせんにん,Kamesennin,
+亀仙人,vocab,4,"亀,仙,人",N/A,N/A,N/A,N/A,かめせんにん,かめせんにん,Kamesennin,Quy Lão Tiên Sinh
 了解,vocab,9,"了,解",N/A,N/A,N/A,N/A,りょうかい,りょうかい,Hiểu,"Rõ, Cho Phép"
 予め,vocab,11,予,N/A,N/A,N/A,N/A,あらかじめ,あらかじめ,Trước,
 予告,vocab,10,"予,告",N/A,N/A,N/A,N/A,よこく,よこく,Báo Trước,
@@ -2498,7 +2504,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 仲間,vocab,17,"仲,間",N/A,N/A,N/A,N/A,なかま,なかま,Đồng Minh,Bạn Bè
 件,vocab,23,件,N/A,N/A,N/A,N/A,けん,けん,Vụ,Việc
 任せる,vocab,22,任,N/A,N/A,N/A,N/A,まかせる,まかせる,Giao Phó,
-任務,vocab,32,"任,務",N/A,N/A,N/A,N/A,にんむ,にんむ,Nhiệm Vụ,
+任務,vocab,32,"任,務",N/A,N/A,N/A,N/A,にんむ,にんむ,Nhiệm Vụ,Nghĩa Vụ
 任天堂,vocab,22,"任,天,堂",N/A,N/A,N/A,N/A,にんてんどう,にんてんどう,Nintendou,
 任意,vocab,22,"任,意",N/A,N/A,N/A,N/A,にんい,にんい,Tự Nguyện,Không Bắt Buộc
 企てる,vocab,15,企,N/A,N/A,N/A,N/A,くわだてる,くわだてる,Toan Tính,
@@ -2666,12 +2672,12 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 傑作,vocab,67,"傑,作",N/A,N/A,N/A,N/A,けっさく,けっさく,Kiệt Tác,
 傘,vocab,65,傘,N/A,N/A,N/A,N/A,かさ,かさ,Ô,
 傘下,vocab,65,"傘,下",N/A,N/A,N/A,N/A,さんか,さんか,Trực Thuộc,
-備える,vocab,37,備,N/A,N/A,N/A,N/A,そなえる,そなえる,Chuẩn Bị,Trang Bị
+備える,vocab,37,備,N/A,N/A,N/A,N/A,そなえる,そなえる,Trang Bị,Chuẩn Bị
 備わる,vocab,37,備,N/A,N/A,N/A,N/A,そなわる,そなわる,Được Trang Bị,
 催す,vocab,52,催,N/A,N/A,N/A,N/A,もよおす,もよおす,Tổ Chức,"Buồn Ngủ, Buồn Nôn"
 催促,vocab,52,"催,促",N/A,N/A,N/A,N/A,さいそく,さいそく,Giục,Hối Thúc
-傷,vocab,36,傷,N/A,N/A,N/A,N/A,きず,きず,Vết Thương,
-傷付く,vocab,36,"傷,付",N/A,N/A,N/A,N/A,きずつく,きずつく,Bị Thương,Tổn Thương
+傷,vocab,36,傷,N/A,N/A,N/A,N/A,きず,きず,Vết Thương,"Vết Xước, Vết Nhơ"
+傷付く,vocab,36,"傷,付",N/A,N/A,N/A,N/A,きずつく,きずつく,Bị Thương,Bị Tổn Thương
 傷付ける,vocab,36,"傷,付",N/A,N/A,N/A,N/A,きずつける,きずつける,Làm Bị Thương,Làm Tổn Thương
 傷跡,vocab,36,"傷,跡",N/A,N/A,N/A,N/A,きずあと,きずあと,Vết Sẹo,Sẹo
 傾く,vocab,66,傾,N/A,N/A,N/A,N/A,かたむく,かたむく,Nghiêng,
@@ -2702,7 +2708,6 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 兄貴,vocab,64,"兄,貴",N/A,N/A,N/A,N/A,あにき,あにき,Anh Trai,
 充実,vocab,29,"充,実",N/A,N/A,N/A,N/A,じゅうじつ,じゅうじつ,Trọn Vẹn,Đầy Đủ
 充電,vocab,29,"充,電",N/A,N/A,N/A,N/A,じゅうでん,じゅうでん,Sạc Điện,
-兆,vocab,35,兆,N/A,N/A,N/A,N/A,ちょう,ちょう,Nghìn Tỷ,
 兆し,vocab,35,兆,N/A,N/A,N/A,N/A,きざし,きざし,Dấu Hiệu,
 兆候,vocab,35,"兆,候",N/A,N/A,N/A,N/A,ちょうこう,ちょうこう,Triệu Chứng,
 先,vocab,11,先,N/A,N/A,N/A,N/A,さき,さき,Trước,"Đằng Trước, Đầu Mút, Mũi"
@@ -2742,6 +2747,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 入院,vocab,18,"入,院",N/A,N/A,N/A,N/A,にゅういん,にゅういん,Nhập Viện,
 全く,vocab,6,全,N/A,N/A,N/A,N/A,まったく,まったく,Hoàn Toàn,
 全て,vocab,6,全,N/A,N/A,N/A,N/A,すべて,すべて,Tất Cả,
+全体,vocab,9,"全,体",N/A,N/A,N/A,N/A,ぜんたい,ぜんたい,Toàn Thể,Toàn Bộ
 全員,vocab,16,"全,員",N/A,N/A,N/A,N/A,ぜんいん,ぜんいん,Mọi Người,
 全国,vocab,12,"全,国",N/A,N/A,N/A,N/A,ぜんこく,ぜんこく,Toàn Quốc,Toàn Nước
 全然,vocab,26,"全,然",N/A,N/A,N/A,N/A,ぜんぜん,ぜんぜん,Zenzen,
@@ -2783,6 +2789,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 円陣,vocab,57,"円,陣",N/A,N/A,N/A,N/A,えんじん,えんじん,Enjin,Đội Hình Vòng Tròn
 冊子,vocab,26,"冊,子",N/A,N/A,N/A,N/A,さっし,さっし,Sách,Ấn Phẩm Quảng Cáo
 再び,vocab,11,再,N/A,N/A,N/A,N/A,ふたたび,ふたたび,Lại,Một Lần Nữa
+再挑戦,vocab,53,"再,挑,戦",N/A,N/A,N/A,N/A,さいちょうせん,さいちょうせん,Thử Lại,Thử Thách Lại
 再来年,vocab,11,"再,来,年",N/A,N/A,N/A,N/A,さらいねん,さらいねん,Năm Sau Nữa,
 再来月,vocab,11,"再,来,月",N/A,N/A,N/A,N/A,さらいげつ,さらいげつ,Tháng Sau Nữa,
 再来週,vocab,11,"再,来,週",N/A,N/A,N/A,N/A,さらいしゅう,さらいしゅう,Tuần Sau Nữa,
@@ -2817,7 +2824,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 凍結,vocab,37,"凍,結",N/A,N/A,N/A,N/A,とうけつ,とうけつ,Đóng Băng,
 凡そ,vocab,5,凡,N/A,N/A,N/A,N/A,およそ,およそ,Khoảng,
 凡ゆる,vocab,5,凡,N/A,N/A,N/A,N/A,あらゆる,あらゆる,Tất Cả,
-処分,vocab,33,"処,分",N/A,N/A,N/A,N/A,しょぶん,しょぶん,Vứt Bỏ,Xử Phạt
+処分,vocab,33,"処,分",N/A,N/A,N/A,N/A,しょぶん,しょぶん,Vứt Bỏ,"Xử Phạt, Xử Lý"
 処女作,vocab,55,"処,女,作",N/A,N/A,N/A,N/A,しょじょさく,しょじょさく,TPDT,Tác Phẩm Đầu Tay
 処理,vocab,33,"処,理",N/A,N/A,N/A,N/A,しょり,しょり,Xử Lý,
 処罰,vocab,33,"処,罰",N/A,N/A,N/A,N/A,しょばつ,しょばつ,Xử Phạt,
@@ -2869,7 +2876,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 切腹,vocab,24,"切,腹",N/A,N/A,N/A,N/A,せっぷく,せっぷく,Seppuku,
 刈る,vocab,33,刈,N/A,N/A,N/A,N/A,かる,かる,Tỉa,"Gặt, Cắt"
 刊行,vocab,34,"刊,行",N/A,N/A,N/A,N/A,かんこう,かんこう,Phát Hành,
-刑事,vocab,37,"刑,事",N/A,N/A,N/A,N/A,けいじ,けいじ,Hình Sự,Cảnh Sát Điều Tra
+刑事,vocab,37,"刑,事",N/A,N/A,N/A,N/A,けいじ,けいじ,Cảnh Sát Điều Tra,Hình Sự
 刑務所,vocab,37,"刑,務,所",N/A,N/A,N/A,N/A,けいむしょ,けいむしょ,Nhà Tù,
 列,vocab,24,列,N/A,N/A,N/A,N/A,れつ,れつ,Hàng,"Cột, Chuỗi"
 列島,vocab,24,"列,島",N/A,N/A,N/A,N/A,れっとう,れっとう,Quần Đảo,
@@ -2933,7 +2940,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 劇場,vocab,38,"劇,場",N/A,N/A,N/A,N/A,げきじょう,げきじょう,Nhà Hát,
 力,vocab,2,力,N/A,N/A,N/A,N/A,ちから,ちから,Sức Mạnh,Lực
 力士,vocab,4,"力,士",N/A,N/A,N/A,N/A,りきし,りきし,Võ Sĩ,Võ Sĩ Sumo
-功績,vocab,35,"功,績",N/A,N/A,N/A,N/A,こうせき,こうせき,Thành Tựu,
+功績,vocab,35,"功,績",N/A,N/A,N/A,N/A,こうせき,こうせき,Thành Tựu,Thành Tích
 加える,vocab,30,加,N/A,N/A,N/A,N/A,くわえる,くわえる,Thêm,
 加わる,vocab,30,加,N/A,N/A,N/A,N/A,くわわる,くわわる,Được Thêm,Tham Gia
 加害者,vocab,54,"加,害,者",N/A,N/A,N/A,N/A,かがいしゃ,かがいしゃ,Bị Cáo,Người Gây Hại
@@ -3117,7 +3124,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 叔父,vocab,50,"叔,父",N/A,N/A,N/A,N/A,おじ,おじ,Chú,
 取り出す,vocab,6,"取,出",N/A,N/A,N/A,N/A,とりだす,とりだす,Lấy Ra,
 取り囲む,vocab,34,"取,囲",N/A,N/A,N/A,N/A,とりかこむ,とりかこむ,Bao Vây,
-取り扱う,vocab,37,"取,扱",N/A,N/A,N/A,N/A,とりあつかう,とりあつかう,Xử Lý,Đối Xử
+取り扱う,vocab,37,"取,扱",N/A,N/A,N/A,N/A,とりあつかう,とりあつかう,Đối Xử,"Xử Lý, Bán, Dùng, Vận Hành"
 取り敢えず,vocab,46,"取,敢",N/A,N/A,N/A,N/A,とりあえず,とりあえず,Trước Mắt,
 取り替える,vocab,39,"取,替",N/A,N/A,N/A,N/A,とりかえる,とりかえる,Đổi,Thay Thế
 取り消す,vocab,13,"取,消",N/A,N/A,N/A,N/A,とりけす,とりけす,Xóa Bỏ,Hủy Bỏ
@@ -3226,9 +3233,9 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 吐き気,vocab,25,"吐,気",N/A,N/A,N/A,N/A,はきけ,はきけ,Buồn Nôn,
 吐息,vocab,54,"吐,息",N/A,N/A,N/A,N/A,といき,といき,Thở Dài,
 吐血,vocab,25,"吐,血",N/A,N/A,N/A,N/A,とけつ,とけつ,Nôn Ra Máu,Thổ Huyết
-向かう,vocab,25,向,N/A,N/A,N/A,N/A,むかう,むかう,Hướng,Hướng Đến
-向く,vocab,24,向,N/A,N/A,N/A,N/A,むく,むく,Hướng,
-向ける,vocab,24,向,N/A,N/A,N/A,N/A,むける,むける,Hướng,
+向かう,vocab,25,向,N/A,N/A,N/A,N/A,むかう,むかう,Hướng,Hướng Về
+向く,vocab,24,向,N/A,N/A,N/A,N/A,むく,むく,Hướng,Hợp
+向ける,vocab,24,向,N/A,N/A,N/A,N/A,むける,むける,Hướng,Hướng Đến
 向こう,vocab,24,向,N/A,N/A,N/A,N/A,むこう,むこう,Đằng Kia,Bên Kia
 向上,vocab,24,"向,上",N/A,N/A,N/A,N/A,こうじょう,こうじょう,Nâng Cao,Cải Thiện
 向日葵,vocab,67,"向,日,葵",N/A,N/A,N/A,N/A,ひまわり,ひまわり,Hoa Hướng Dương,
@@ -3252,6 +3259,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 呆然,vocab,42,"呆,然",N/A,N/A,N/A,N/A,ぼうぜん,ぼうぜん,Cạn Lời,Sốc
 告げる,vocab,21,告,N/A,N/A,N/A,N/A,つげる,つげる,Báo,"Kể, Nói"
 告白,vocab,10,"告,白",N/A,N/A,N/A,N/A,こくはく,こくはく,Thổ Lộ,Tỏ Tình
+呑む,vocab,62,呑,N/A,N/A,N/A,N/A,のむ,のむ,Uống,Nuốt
 周り,vocab,34,周,N/A,N/A,N/A,N/A,まわり,まわり,Xung Quanh,
 周囲,vocab,34,"周,囲",N/A,N/A,N/A,N/A,しゅうい,しゅうい,Chu Vi,
 周期,vocab,34,"周,期",N/A,N/A,N/A,N/A,しゅうき,しゅうき,Chu Kỳ,
@@ -3354,7 +3362,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 回答,vocab,23,"回,答",N/A,N/A,N/A,N/A,かいとう,かいとう,Trả Lời,Hồi Đáp
 回転,vocab,19,"回,転",N/A,N/A,N/A,N/A,かいてん,かいてん,Quay Vòng,"Quay, Xoay"
 回転寿司,vocab,19,"回,転,寿,司",N/A,N/A,N/A,N/A,かいてんずし,かいてんずし,Kaitenzushi,Sushi Băng Chuyền
-回避,vocab,35,"回,避",N/A,N/A,N/A,N/A,かいひ,かいひ,Tránh,
+回避,vocab,35,"回,避",N/A,N/A,N/A,N/A,かいひ,かいひ,Tránh,Né
 回顧,vocab,68,"回,顧",N/A,N/A,N/A,N/A,かいこ,かいこ,Hồi Tưởng,
 団体,vocab,12,"団,体",N/A,N/A,N/A,N/A,だんたい,だんたい,Đoàn Thể,"Tập Thể, Nhóm"
 団子,vocab,12,"団,子",N/A,N/A,N/A,N/A,だんご,だんご,Dango,
@@ -3364,6 +3372,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 困難,vocab,23,"困,難",N/A,N/A,N/A,N/A,こんなん,こんなん,Khó Khăn,
 囲う,vocab,44,囲,N/A,N/A,N/A,N/A,かこう,かこう,Bao Bọc,
 囲む,vocab,34,囲,N/A,N/A,N/A,N/A,かこむ,かこむ,Bao Quanh,
+囲炉裏,vocab,52,"囲,炉,裏",N/A,N/A,N/A,N/A,いろり,いろり,Irori,Bếp Sưởi
 図,vocab,16,図,N/A,N/A,N/A,N/A,ず,ず,Biểu Đồ,
 図る,vocab,60,図,N/A,N/A,N/A,N/A,はかる,はかる,Nhằm,Lập Kế Hoạch
 図星,vocab,53,"図,星",N/A,N/A,N/A,N/A,ずぼし,ずぼし,Tim Đen,
@@ -3415,9 +3424,9 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 坊主,vocab,26,"坊,主",N/A,N/A,N/A,N/A,ぼうず,ぼうず,Đầu Trọc,
 垂らす,vocab,35,垂,N/A,N/A,N/A,N/A,たらす,たらす,Hạ Xuống,Làm Nhỏ Giọt
 垂れる,vocab,35,垂,N/A,N/A,N/A,N/A,たれる,たれる,Rủ Xuống,Nhỏ Giọt
-垂れ幕,vocab,36,"垂,幕",N/A,N/A,N/A,N/A,たれまく,たれまく,Taremaku,Băng Rôn Dọc
+垂れ幕,vocab,36,"垂,幕",N/A,N/A,N/A,N/A,たれまく,たれまく,Băng Rôn Dọc,
 垂直,vocab,35,"垂,直",N/A,N/A,N/A,N/A,すいちょく,すいちょく,Thẳng Đứng,
-型,vocab,25,型,N/A,N/A,N/A,N/A,かた,かた,Hình,"Kiểu, Dáng"
+型,vocab,25,型,N/A,N/A,N/A,N/A,かた,かた,Kiểu,"Hình, Dáng"
 垣,vocab,53,垣,N/A,N/A,N/A,N/A,かき,かき,Hàng Rào,
 垣根,vocab,53,"垣,根",N/A,N/A,N/A,N/A,かきね,かきね,Hàng Rào,
 垣間見る,vocab,53,"垣,間,見",N/A,N/A,N/A,N/A,かいまみる,かいまみる,Hình Dung,Thấy Được Phần Nào
@@ -3475,7 +3484,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 墨,vocab,68,墨,N/A,N/A,N/A,N/A,すみ,すみ,Mực,
 壁,vocab,35,壁,N/A,N/A,N/A,N/A,かべ,かべ,Tường,
 壁掛け,vocab,35,"壁,掛",N/A,N/A,N/A,N/A,かべかけ,かべかけ,Treo Tường,
-壊す,vocab,27,壊,N/A,N/A,N/A,N/A,こわす,こわす,Phá Hoại,Làm Hỏng
+壊す,vocab,27,壊,N/A,N/A,N/A,N/A,こわす,こわす,Phá Hoại,"Phá, Làm Hỏng"
 壊れる,vocab,27,壊,N/A,N/A,N/A,N/A,こわれる,こわれる,Hỏng,Vỡ
 士官,vocab,4,"士,官",N/A,N/A,N/A,N/A,しかん,しかん,Sĩ Quan,
 声,vocab,9,声,N/A,N/A,N/A,N/A,こえ,こえ,Giọng,
@@ -3511,6 +3520,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 外国,vocab,12,"外,国",N/A,N/A,N/A,N/A,がいこく,がいこく,Ngoại Quốc,Nước Ngoài
 外見,vocab,6,"外,見",N/A,N/A,N/A,N/A,がいけん,がいけん,Bề Ngoài,Ngoại Hình
 多い,vocab,4,多,N/A,N/A,N/A,N/A,おおい,おおい,Nhiều,
+多元宇宙,vocab,35,"多,元,宇,宙",N/A,N/A,N/A,N/A,たげんうちゅう,たげんうちゅう,Đa Vũ Trụ,
 多分,vocab,4,"多,分",N/A,N/A,N/A,N/A,たぶん,たぶん,Có Lẽ,
 多少,vocab,4,"多,少",N/A,N/A,N/A,N/A,たしょう,たしょう,Chút,Hơi
 多忙,vocab,34,"多,忙",N/A,N/A,N/A,N/A,たぼう,たぼう,Bận,
@@ -3656,15 +3666,14 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 威張る,vocab,53,"威,張",N/A,N/A,N/A,N/A,いばる,いばる,Ra Vẻ,Hống Hách
 娘,vocab,21,娘,N/A,N/A,N/A,N/A,むすめ,むすめ,Con Gái,Cô Gái
 婚姻,vocab,47,"婚,姻",N/A,N/A,N/A,N/A,こんいん,こんいん,Hôn Nhân,
-婚姻届,vocab,47,"婚,姻,届",N/A,N/A,N/A,N/A,こんいんとどけ,こんいんとどけ,Konintodoke,Giấy Đăng Ký Kết Hôn
+婚姻届,vocab,47,"婚,姻,届",N/A,N/A,N/A,N/A,こんいんとどけ,こんいんとどけ,GDKKH,Giấy Đăng Ký Kết Hôn
 婦人,vocab,36,"婦,人",N/A,N/A,N/A,N/A,ふじん,ふじん,Quý Bà,
 婿,vocab,66,婿,N/A,N/A,N/A,N/A,むこ,むこ,Chú Rể,"Con Rể, Chồng"
 嫁,vocab,66,嫁,N/A,N/A,N/A,N/A,よめ,よめ,Cô Dâu,"Con Dâu, Vợ"
 嫁ぐ,vocab,66,嫁,N/A,N/A,N/A,N/A,とつぐ,とつぐ,Lấy Chồng,
-嫉妬,vocab,35,"嫉,妬",N/A,N/A,N/A,N/A,しっと,しっと,Ghen,
+嫉妬,vocab,35,"嫉,妬",N/A,N/A,N/A,N/A,しっと,しっと,Ghen,Ghen Tuông
 嫌,vocab,36,嫌,N/A,N/A,N/A,N/A,いや,いや,Ghét,"Không Thích, Không Muốn"
 嫌い,vocab,36,嫌,N/A,N/A,N/A,N/A,きらい,きらい,Ghét,
-嫌う,vocab,36,嫌,N/A,N/A,N/A,N/A,きらう,きらう,Ghét,
 嫌がる,vocab,36,嫌,N/A,N/A,N/A,N/A,いやがる,いやがる,Ghét,"Không Thích, Không Muốn"
 嫌悪,vocab,59,"嫌,悪",N/A,N/A,N/A,N/A,けんお,けんお,Ghét,"Chán Ghét, Căm Ghét"
 嫌疑,vocab,59,"嫌,疑",N/A,N/A,N/A,N/A,けんぎ,けんぎ,Nghi Ngờ,
@@ -3697,7 +3706,6 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 学院,vocab,18,"学,院",N/A,N/A,N/A,N/A,がくいん,がくいん,Học Viện,
 孫,vocab,55,孫,N/A,N/A,N/A,N/A,まご,まご,Cháu,
 宇宙,vocab,35,"宇,宙",N/A,N/A,N/A,N/A,うちゅう,うちゅう,Vũ Trụ,
-宇宙人,vocab,35,"宇,宙,人",N/A,N/A,N/A,N/A,うちゅうじん,うちゅうじん,Uchuujin,Người Ngoài Hành Tinh
 宇宙飛行士,vocab,35,"宇,宙,飛,行,士",N/A,N/A,N/A,N/A,うちゅうひこうし,うちゅうひこうし,Phi Hành Gia,
 守る,vocab,23,守,N/A,N/A,N/A,N/A,まもる,まもる,Bảo Vệ,
 安い,vocab,6,安,N/A,N/A,N/A,N/A,やすい,やすい,Rẻ,
@@ -3730,7 +3738,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 実在,vocab,14,"実,在",N/A,N/A,N/A,N/A,じつざい,じつざい,Thực Tại,Thực Sự Tồn Tại
 実家,vocab,12,"実,家",N/A,N/A,N/A,N/A,じっか,じっか,Jikka,Nhà Bố Mẹ Đẻ
 実況,vocab,38,"実,況",N/A,N/A,N/A,N/A,じっきょう,じっきょう,Thực Trạng,
-実績,vocab,35,"実,績",N/A,N/A,N/A,N/A,じっせき,じっせき,Thành Tựu,
+実績,vocab,35,"実,績",N/A,N/A,N/A,N/A,じっせき,じっせき,Thành Tựu,Thành Tích
 実践,vocab,67,"実,践",N/A,N/A,N/A,N/A,じっせん,じっせん,Thực Hành,
 実践的,vocab,67,"実,践,的",N/A,N/A,N/A,N/A,じっせんてき,じっせんてき,Thực Tiễn,
 実際,vocab,58,"実,際",N/A,N/A,N/A,N/A,じっさい,じっさい,Thực Tế,
@@ -4098,6 +4106,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 待ち伏せる,vocab,30,"待,伏",N/A,N/A,N/A,N/A,まちぶせる,まちぶせる,Mai Phục,Phục Kích
 待つ,vocab,9,待,N/A,N/A,N/A,N/A,まつ,まつ,Đợi,Chờ
 待合室,vocab,17,"待,合,室",N/A,N/A,N/A,N/A,まちあいしつ,まちあいしつ,Phòng Chờ,
+待望,vocab,51,"待,望",N/A,N/A,N/A,N/A,たいぼう,たいぼう,Mong Đợi,Mong Mỏi
 待機,vocab,32,"待,機",N/A,N/A,N/A,N/A,たいき,たいき,Đợi,Chờ
 待遇,vocab,43,"待,遇",N/A,N/A,N/A,N/A,たいぐう,たいぐう,Đãi Ngộ,
 後,vocab,8,後,N/A,N/A,N/A,N/A,あと,"あと, ご",Sau,
@@ -4177,7 +4186,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 思い出,vocab,17,"思,出",N/A,N/A,N/A,N/A,おもいで,おもいで,Kỷ Niệm,
 思い出す,vocab,17,"思,出",N/A,N/A,N/A,N/A,おもいだす,おもいだす,Nhớ Ra,Nhớ Lại
 思う,vocab,17,思,N/A,N/A,N/A,N/A,おもう,おもう,Nghĩ,
-思想,vocab,30,"思,想",N/A,N/A,N/A,N/A,しそう,しそう,Tư Tưởng,
+思想,vocab,30,"思,想",N/A,N/A,N/A,N/A,しそう,しそう,Tư Tưởng,Suy Nghĩ
 思春期,vocab,18,"思,春,期",N/A,N/A,N/A,N/A,ししゅんき,ししゅんき,Tuổi Dậy Thì,
 怠い,vocab,52,怠,N/A,N/A,N/A,N/A,だるい,だるい,Uể Oải,Phiền Phức
 怠ける,vocab,52,怠,N/A,N/A,N/A,N/A,なまける,なまける,Lười,
@@ -4191,7 +4200,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 性別,vocab,16,"性,別",N/A,N/A,N/A,N/A,せいべつ,せいべつ,Giới Tính,
 性格,vocab,33,"性,格",N/A,N/A,N/A,N/A,せいかく,せいかく,Tính Cách,
 性欲,vocab,32,"性,欲",N/A,N/A,N/A,N/A,せいよく,せいよく,Tính Dục,
-性癖,vocab,70,"性,癖",N/A,N/A,N/A,N/A,せいへき,せいへき,Fetish,Sở Thích
+性癖,vocab,70,"性,癖",N/A,N/A,N/A,N/A,せいへき,せいへき,Sở Thích,
 性能,vocab,32,"性,能",N/A,N/A,N/A,N/A,せいのう,せいのう,Hiệu Năng,
 性質,vocab,64,"性,質",N/A,N/A,N/A,N/A,せいしつ,せいしつ,Tính Chất,Tính Tình
 怪しい,vocab,31,怪,N/A,N/A,N/A,N/A,あやしい,あやしい,Đáng Nghi,
@@ -4219,7 +4228,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 息子,vocab,54,"息,子",N/A,N/A,N/A,N/A,むすこ,むすこ,Con Trai,
 恵まれる,vocab,56,恵,N/A,N/A,N/A,N/A,めぐまれる,めぐまれる,Được Ban Cho,May Mắn
 恵む,vocab,56,恵,N/A,N/A,N/A,N/A,めぐむ,めぐむ,Ban Cho,
-悔しい,vocab,36,悔,N/A,N/A,N/A,N/A,くやしい,くやしい,Cay Cú,
+悔しい,vocab,36,悔,N/A,N/A,N/A,N/A,くやしい,くやしい,Hối Tiếc,"Bực Bội, Cay Cú"
 悔やむ,vocab,36,悔,N/A,N/A,N/A,N/A,くやむ,くやむ,Thương Tiếc,Hối Hận
 悟る,vocab,57,悟,N/A,N/A,N/A,N/A,さとる,さとる,Giác Ngộ,
 悠々,vocab,62,"悠,々",N/A,N/A,N/A,N/A,ゆうゆう,ゆうゆう,Ung Dung,Thong Thả
@@ -4307,11 +4316,12 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 懸念,vocab,46,"懸,念",N/A,N/A,N/A,N/A,けねん,けねん,Quan Ngại,
 成し遂げる,vocab,64,"成,遂",N/A,N/A,N/A,N/A,なしとげる,なしとげる,Đạt Được,Hoàn Thành
 成る,vocab,7,成,N/A,N/A,N/A,N/A,なる,なる,Thành,
+成分,vocab,50,"成,分",N/A,N/A,N/A,N/A,せいぶん,せいぶん,Thành Phần,
 成功,vocab,35,"成,功",N/A,N/A,N/A,N/A,せいこう,せいこう,Thành Công,
 成果,vocab,22,"成,果",N/A,N/A,N/A,N/A,せいか,せいか,Thành Quả,
 成熟,vocab,69,"成,熟",N/A,N/A,N/A,N/A,せいじゅく,せいじゅく,Chín,Trưởng Thành
 成立,vocab,7,"成,立",N/A,N/A,N/A,N/A,せいりつ,せいりつ,Hình Thành,
-成績,vocab,35,"成,績",N/A,N/A,N/A,N/A,せいせき,せいせき,Thành Tích,
+成績,vocab,35,"成,績",N/A,N/A,N/A,N/A,せいせき,せいせき,Thành Tích,Điểm
 成長,vocab,7,"成,長",N/A,N/A,N/A,N/A,せいちょう,せいちょう,Trưởng Thành,
 我々,vocab,29,"我,々",N/A,N/A,N/A,N/A,われわれ,われわれ,Chúng Tôi,Chúng Ta
 我が～,vocab,29,我,N/A,N/A,N/A,N/A,わが,わが,Của Tôi,Của Chúng Tôi
@@ -4363,7 +4373,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 打つ,vocab,33,打,N/A,N/A,N/A,N/A,うつ,うつ,Đập,Gõ
 打付ける,vocab,33,"打,付",N/A,N/A,N/A,N/A,ぶつける,ぶつける,Va,Đập
 払う,vocab,16,払,N/A,N/A,N/A,N/A,はらう,はらう,Trả Tiền,Phủi
-扱う,vocab,37,扱,N/A,N/A,N/A,N/A,あつかう,あつかう,Xử Lý,Đối Xử
+扱う,vocab,37,扱,N/A,N/A,N/A,N/A,あつかう,あつかう,Đối Xử,"Xử Lý, Bán, Dùng, Vận Hành"
 批判,vocab,42,"批,判",N/A,N/A,N/A,N/A,ひはん,ひはん,Phê Phán,
 批評,vocab,42,"批,評",N/A,N/A,N/A,N/A,ひひょう,ひひょう,Phê Bình,
 承る,vocab,48,承,N/A,N/A,N/A,N/A,うけたまわる,うけたまわる,Nhận,Nghe
@@ -4426,7 +4436,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 拝む,vocab,48,拝,N/A,N/A,N/A,N/A,おがむ,おがむ,Khấn Vái,
 拝借,vocab,48,"拝,借",N/A,N/A,N/A,N/A,はいしゃく,はいしゃく,Mượn,
 拝見,vocab,48,"拝,見",N/A,N/A,N/A,N/A,はいけん,はいけん,Xem,
-拡大,vocab,50,"拡,大",N/A,N/A,N/A,N/A,かくだい,かくだい,Khuếch Đại,
+拡大,vocab,50,"拡,大",N/A,N/A,N/A,N/A,かくだい,かくだい,Khuếch Đại,Phóng To
 拡張,vocab,50,"拡,張",N/A,N/A,N/A,N/A,かくちょう,かくちょう,Mở Rộng,
 拡散,vocab,63,"拡,散",N/A,N/A,N/A,N/A,かくさん,かくさん,Lan Truyền,Khuếch Tán
 括る,vocab,42,括,N/A,N/A,N/A,N/A,くくる,くくる,Buộc,
@@ -4452,7 +4462,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 指紋,vocab,57,"指,紋",N/A,N/A,N/A,N/A,しもん,しもん,Vân Tay,
 指輪,vocab,41,"指,輪",N/A,N/A,N/A,N/A,ゆびわ,ゆびわ,Nhẫn,
 挑む,vocab,40,挑,N/A,N/A,N/A,N/A,いどむ,いどむ,Thách Thức,
-挑戦,vocab,40,"挑,戦",N/A,N/A,N/A,N/A,ちょうせん,ちょうせん,Thử Thách,
+挑戦,vocab,40,"挑,戦",N/A,N/A,N/A,N/A,ちょうせん,ちょうせん,Thử Thách,Thử
 挙げる,vocab,43,挙,N/A,N/A,N/A,N/A,あげる,あげる,Giơ Lên,Nêu Ra
 挟まる,vocab,52,挟,N/A,N/A,N/A,N/A,はさまる,はさまる,Bị Kẹp,
 挟む,vocab,52,挟,N/A,N/A,N/A,N/A,はさむ,はさむ,Kẹp,Chèn
@@ -4468,7 +4478,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 捕まえる,vocab,33,捕,N/A,N/A,N/A,N/A,つかまえる,つかまえる,Tóm,"Nắm, Bắt"
 捕まる,vocab,33,捕,N/A,N/A,N/A,N/A,つかまる,つかまる,Bị Tóm,"Nắm, Bị Bắt"
 捕らえる,vocab,44,捕,N/A,N/A,N/A,N/A,とらえる,とらえる,Bắt,"Tóm, Nắm Được"
-捕獲,vocab,33,"捕,獲",N/A,N/A,N/A,N/A,ほかく,ほかく,Bắt,
+捕獲,vocab,33,"捕,獲",N/A,N/A,N/A,N/A,ほかく,ほかく,Bắt,＊Bắt (thường dùng cho thú)
 捗る,vocab,56,捗,N/A,N/A,N/A,N/A,はかどる,はかどる,Tiến Triển,
 捜す,vocab,38,捜,N/A,N/A,N/A,N/A,さがす,さがす,Tìm Kiếm,
 捜査,vocab,38,"捜,査",N/A,N/A,N/A,N/A,そうさ,そうさ,Điều Tra,
@@ -4658,7 +4668,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 方言,vocab,9,"方,言",N/A,N/A,N/A,N/A,ほうげん,ほうげん,Từ Địa Phương,Tiếng Địa Phương
 方針,vocab,51,"方,針",N/A,N/A,N/A,N/A,ほうしん,ほうしん,Phương Châm,
 施行,vocab,36,"施,行",N/A,N/A,N/A,N/A,しこう,"しこう, せこう",Thi Hành,
-施設,vocab,36,"施,設",N/A,N/A,N/A,N/A,しせつ,しせつ,Cơ Sở,
+施設,vocab,36,"施,設",N/A,N/A,N/A,N/A,しせつ,しせつ,Cơ Sở,Cơ Sở Vật Chất
 旅,vocab,17,旅,N/A,N/A,N/A,N/A,たび,たび,Chuyến Đi,
 旅券,vocab,44,"旅,券",N/A,N/A,N/A,N/A,りょけん,りょけん,Hộ Chiếu,
 旅行,vocab,17,"旅,行",N/A,N/A,N/A,N/A,りょこう,りょこう,Du Lịch,
@@ -4695,7 +4705,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 日誌,vocab,45,"日,誌",N/A,N/A,N/A,N/A,にっし,にっし,Nhật Ký,Sổ Ghi Chép
 日課,vocab,21,"日,課",N/A,N/A,N/A,N/A,にっか,にっか,TQHN,Thói Quen Hằng Ngày
 旦那,vocab,27,"旦,那",N/A,N/A,N/A,N/A,だんな,だんな,Chồng,
-旧姓,vocab,49,"旧,姓",N/A,N/A,N/A,N/A,きゅうせい,きゅうせい,Kyuusei,Tên Cũ
+旧姓,vocab,49,"旧,姓",N/A,N/A,N/A,N/A,きゅうせい,きゅうせい,Tên Cũ,
 旧式,vocab,34,"旧,式",N/A,N/A,N/A,N/A,きゅうしき,きゅうしき,Kiểu Cũ,
 旧暦,vocab,34,"旧,暦",N/A,N/A,N/A,N/A,きゅうれき,きゅうれき,Âm Lịch,
 旧正月,vocab,34,"旧,正,月",N/A,N/A,N/A,N/A,きゅうしょうがつ,きゅうしょうがつ,Tết Nguyên Đán,
@@ -4723,7 +4733,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 星空,vocab,21,"星,空",N/A,N/A,N/A,N/A,ほしぞら,ほしぞら,Trời Sao,
 映す,vocab,8,映,N/A,N/A,N/A,N/A,うつす,うつす,Chiếu,
 映る,vocab,8,映,N/A,N/A,N/A,N/A,うつる,うつる,Được Chiếu,
-映像,vocab,28,"映,像",N/A,N/A,N/A,N/A,えいぞう,えいぞう,Hình Ảnh,
+映像,vocab,28,"映,像",N/A,N/A,N/A,N/A,えいぞう,えいぞう,Hình Ảnh,Phim Ảnh
 映画,vocab,11,"映,画",N/A,N/A,N/A,N/A,えいが,えいが,Phim,
 映画館,vocab,14,"映,画,館",N/A,N/A,N/A,N/A,えいがかん,えいがかん,Rạp Phim,Rạp Chiếu Phim
 春,vocab,17,春,N/A,N/A,N/A,N/A,はる,はる,Xuân,
@@ -5115,7 +5125,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 気球,vocab,36,"気,球",N/A,N/A,N/A,N/A,ききゅう,ききゅう,Khí Cầu,Khinh Khí Cầu
 気絶,vocab,29,"気,絶",N/A,N/A,N/A,N/A,きぜつ,きぜつ,Bất Tỉnh,Ngất Xỉu
 気象庁,vocab,13,"気,象,庁",N/A,N/A,N/A,N/A,きしょうちょう,きしょうちょう,Cục Khí Tượng,
-気軽,vocab,36,"気,軽",N/A,N/A,N/A,N/A,きがる,きがる,Thoải Mái,
+気軽,vocab,36,"気,軽",N/A,N/A,N/A,N/A,きがる,きがる,Thoải Mái,Đừng Ngại
 水,vocab,3,水,N/A,N/A,N/A,N/A,みず,みず,Nước,
 水分,vocab,4,"水,分",N/A,N/A,N/A,N/A,すいぶん,すいぶん,Hàm Lượng Nước,
 水族館,vocab,14,"水,族,館",N/A,N/A,N/A,N/A,すいぞくかん,すいぞくかん,Thủy Cung,
@@ -5127,7 +5137,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 水着,vocab,18,"水,着",N/A,N/A,N/A,N/A,みずぎ,みずぎ,Đồ Bơi,
 水道,vocab,7,"水,道",N/A,N/A,N/A,N/A,すいどう,すいどう,Nước Máy,
 水銀,vocab,26,"水,銀",N/A,N/A,N/A,N/A,すいぎん,すいぎん,Thủy Ngân,
-氷,vocab,34,氷,N/A,N/A,N/A,N/A,こおり,こおり,Băng,
+氷,vocab,34,氷,N/A,N/A,N/A,N/A,こおり,こおり,Băng,Đá
 氷山,vocab,34,"氷,山",N/A,N/A,N/A,N/A,ひょうざん,ひょうざん,Tảng Băng,
 永久,vocab,28,"永,久",N/A,N/A,N/A,N/A,えいきゅう,えいきゅう,Vĩnh Cửu,
 永遠,vocab,28,"永,遠",N/A,N/A,N/A,N/A,えいえん,えいえん,Vĩnh Viễn,
@@ -5306,7 +5316,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 渋い,vocab,25,渋,N/A,N/A,N/A,N/A,しぶい,しぶい,Chát,Nhã Nhặn
 渋滞,vocab,67,"渋,滞",N/A,N/A,N/A,N/A,じゅうたい,じゅうたい,Tắc Đường,
 渋谷,vocab,25,"渋,谷",N/A,N/A,N/A,N/A,しぶや,しぶや,Shibuya,
-減らす,vocab,24,減,N/A,N/A,N/A,N/A,へらす,へらす,Giảm,
+減らす,vocab,24,減,N/A,N/A,N/A,N/A,へらす,へらす,Làm Giảm,Giảm
 減る,vocab,24,減,N/A,N/A,N/A,N/A,へる,へる,Giảm,
 減少,vocab,24,"減,少",N/A,N/A,N/A,N/A,げんしょう,げんしょう,Giảm,
 減速,vocab,24,"減,速",N/A,N/A,N/A,N/A,げんそく,げんそく,Giảm Tốc,
@@ -5318,7 +5328,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 温厚,vocab,51,"温,厚",N/A,N/A,N/A,N/A,おんこう,おんこう,Dịu Dàng,
 温帯,vocab,28,"温,帯",N/A,N/A,N/A,N/A,おんたい,おんたい,Ôn Đới,
 温度,vocab,28,"温,度",N/A,N/A,N/A,N/A,おんど,おんど,Nhiệt Độ,
-温暖,vocab,36,"温,暖",N/A,N/A,N/A,N/A,おんだん,おんだん,Ấm,
+温暖,vocab,36,"温,暖",N/A,N/A,N/A,N/A,おんだん,おんだん,Ấm,Ôn Hòa
 温泉,vocab,28,"温,泉",N/A,N/A,N/A,N/A,おんせん,おんせん,Onsen,Suối Nước Nóng
 測る,vocab,60,測,N/A,N/A,N/A,N/A,はかる,はかる,Đo,
 測定,vocab,60,"測,定",N/A,N/A,N/A,N/A,そくてい,そくてい,Đo,Đo Đạc
@@ -5336,7 +5346,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 湿気る,vocab,63,"湿,気",N/A,N/A,N/A,N/A,しっける,しっける,Ỉu,
 満たす,vocab,35,満,N/A,N/A,N/A,N/A,みたす,みたす,Đáp Ứng,Làm Đầy
 満ちる,vocab,35,満,N/A,N/A,N/A,N/A,みちる,みちる,Đầy,
-満喫,vocab,34,"満,喫",N/A,N/A,N/A,N/A,まんきつ,まんきつ,Tận Hưởng,Thưởng Thức
+満喫,vocab,34,"満,喫",N/A,N/A,N/A,N/A,まんきつ,まんきつ,Thưởng Thức,
 満点,vocab,34,"満,点",N/A,N/A,N/A,N/A,まんてん,まんてん,Manten,Điểm Tuyệt Đối
 満足,vocab,34,"満,足",N/A,N/A,N/A,N/A,まんぞく,まんぞく,Hài Lòng,"Thỏa Mãn, Mãn Nguyện"
 源,vocab,66,源,N/A,N/A,N/A,N/A,みなもと,みなもと,Nguồn,
@@ -5353,7 +5363,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 溶ける,vocab,48,溶,N/A,N/A,N/A,N/A,とける,とける,Tan,
 溶岩,vocab,48,"溶,岩",N/A,N/A,N/A,N/A,ようがん,ようがん,Dung Nham,
 滅びる,vocab,36,滅,N/A,N/A,N/A,N/A,ほろびる,ほろびる,Diệt Vong,Tiêu Tan
-滅ぼす,vocab,36,滅,N/A,N/A,N/A,N/A,ほろぼす,ほろぼす,Hủy Diệt,
+滅ぼす,vocab,36,滅,N/A,N/A,N/A,N/A,ほろぼす,ほろぼす,Hủy Diệt,Tiêu Diệt
 滅亡,vocab,36,"滅,亡",N/A,N/A,N/A,N/A,めつぼう,めつぼう,Diệt Vong,
 滅茶苦茶,vocab,36,"滅,茶,苦",N/A,N/A,N/A,N/A,めちゃくちゃ,めちゃくちゃ,Cực Kỳ,"Rất, Lố Bịch"
 滑らか,vocab,46,滑,N/A,N/A,N/A,N/A,なめらか,なめらか,Trơn Tru,Mịn
@@ -5420,7 +5430,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 灰皿,vocab,20,"灰,皿",N/A,N/A,N/A,N/A,はいざら,はいざら,Gạt Tàn,
 灰色,vocab,20,"灰,色",N/A,N/A,N/A,N/A,はいいろ,はいいろ,Màu Xám,
 災害,vocab,24,"災,害",N/A,N/A,N/A,N/A,さいがい,さいがい,Thảm Họa,"Tai Nạn, Thiên Tai"
-災難,vocab,23,"災,難",N/A,N/A,N/A,N/A,さいなん,さいなん,Hoạn Nạn,
+災難,vocab,23,"災,難",N/A,N/A,N/A,N/A,さいなん,さいなん,Hoạn Nạn,Thảm Họa
 炊く,vocab,22,炊,N/A,N/A,N/A,N/A,たく,たく,Nấu,
 炊事,vocab,22,"炊,事",N/A,N/A,N/A,N/A,すいじ,すいじ,Nấu Ăn,Việc Bếp Núc
 炊飯器,vocab,22,"炊,飯,器",N/A,N/A,N/A,N/A,すいはんき,すいはんき,Nồi Cơm,
@@ -5448,7 +5458,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 無償,vocab,60,"無,償",N/A,N/A,N/A,N/A,むしょう,むしょう,Miễn Phí,
 無双,vocab,19,"無,双",N/A,N/A,N/A,N/A,むそう,むそう,Vô Song,
 無害,vocab,24,"無,害",N/A,N/A,N/A,N/A,むがい,むがい,Vô Hại,
-無敵,vocab,37,"無,敵",N/A,N/A,N/A,N/A,むてき,むてき,Vô Địch,
+無敵,vocab,37,"無,敵",N/A,N/A,N/A,N/A,むてき,むてき,Vô Đối,
 無料,vocab,17,"無,料",N/A,N/A,N/A,N/A,むりょう,むりょう,Miễn Phí,
 無条件,vocab,23,"無,条,件",N/A,N/A,N/A,N/A,むじょうけん,むじょうけん,Vô Điều Kiện,
 無理,vocab,14,"無,理",N/A,N/A,N/A,N/A,むり,むり,Không Thể,Vô Lý
@@ -5564,7 +5574,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 狂わす,vocab,42,狂,N/A,N/A,N/A,N/A,くるわす,くるわす,Làm Điên,
 狐,vocab,33,狐,N/A,N/A,N/A,N/A,きつね,きつね,Cáo,
 狙い,vocab,29,狙,N/A,N/A,N/A,N/A,ねらい,ねらい,Mục Tiêu,
-狙う,vocab,29,狙,N/A,N/A,N/A,N/A,ねらう,ねらう,Nhắm,
+狙う,vocab,29,狙,N/A,N/A,N/A,N/A,ねらう,ねらう,Nhắm Tới,"Nhắm Vào, Nhắm"
 狙撃,vocab,29,"狙,撃",N/A,N/A,N/A,N/A,そげき,そげき,Nhắm Bắn,Bắn Tỉa
 狩る,vocab,52,狩,N/A,N/A,N/A,N/A,かる,かる,Săn,Hái
 狩猟,vocab,52,"狩,猟",N/A,N/A,N/A,N/A,しゅりょう,しゅりょう,Săn Bắn,Săn
@@ -5606,7 +5616,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 珍味,vocab,51,"珍,味",N/A,N/A,N/A,N/A,ちんみ,ちんみ,Món Hiếm,Cao Lương Mỹ Vị
 珍品,vocab,51,"珍,品",N/A,N/A,N/A,N/A,ちんぴん,ちんぴん,Đồ Hiếm,Hàng Hiếm
 班,vocab,38,班,N/A,N/A,N/A,N/A,はん,はん,Nhóm,"Ban, Đội"
-現す,vocab,36,現,N/A,N/A,N/A,N/A,あらわす,あらわす,Xuất Hiện,
+現す,vocab,36,現,N/A,N/A,N/A,N/A,あらわす,あらわす,Xuất Hiện,"Lộ Diện, Biểu Hiện"
 現に,vocab,14,現,N/A,N/A,N/A,N/A,げんに,げんに,Hiện Tại,
 現れる,vocab,14,現,N/A,N/A,N/A,N/A,あらわれる,あらわれる,Xuất Hiện,
 現在,vocab,14,"現,在",N/A,N/A,N/A,N/A,げんざい,げんざい,Hiện Tại,
@@ -5715,8 +5725,8 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 痒い,vocab,60,痒,N/A,N/A,N/A,N/A,かゆい,かゆい,Ngứa,
 痒み,vocab,60,痒,N/A,N/A,N/A,N/A,かゆみ,かゆみ,Ngứa,
 痛い,vocab,35,痛,N/A,N/A,N/A,N/A,いたい,いたい,Đau,
-痛む,vocab,35,痛,N/A,N/A,N/A,N/A,いたむ,いたむ,Đau,
-痛める,vocab,35,痛,N/A,N/A,N/A,N/A,いためる,いためる,Làm Đau,
+痛む,vocab,35,痛,N/A,N/A,N/A,N/A,いたむ,いたむ,Đau,"Bị Đau, Bị Hỏng"
+痛める,vocab,35,痛,N/A,N/A,N/A,N/A,いためる,いためる,Làm Đau,Làm Phiền
 痛恨,vocab,53,"痛,恨",N/A,N/A,N/A,N/A,つうこん,つうこん,Đau Lòng,Hối Tiếc
 痛車,vocab,44,"痛,車",N/A,N/A,N/A,N/A,いたしゃ,いたしゃ,Itasha,
 痩せる,vocab,62,痩,N/A,N/A,N/A,N/A,やせる,やせる,Gầy,"Gầy Đi, Giảm Cân"
@@ -5756,6 +5766,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 皇太子,vocab,52,"皇,太,子",N/A,N/A,N/A,N/A,こうたいし,こうたいし,Hoàng Thái Tử,
 皇帝,vocab,52,"皇,帝",N/A,N/A,N/A,N/A,こうてい,こうてい,Hoàng Đế,
 皮,vocab,15,皮,N/A,N/A,N/A,N/A,かわ,かわ,Vỏ,Da
+皮肉,vocab,51,"皮,肉",N/A,N/A,N/A,N/A,ひにく,ひにく,Trớ Trêu,Mỉa Mai
 皮膚,vocab,69,"皮,膚",N/A,N/A,N/A,N/A,ひふ,ひふ,Da,
 皮膚病,vocab,69,"皮,膚,病",N/A,N/A,N/A,N/A,ひふびょう,ひふびょう,Bệnh Da,
 皮革,vocab,23,"皮,革",N/A,N/A,N/A,N/A,ひかく,ひかく,Da,
@@ -5855,6 +5866,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 知る,vocab,8,知,N/A,N/A,N/A,N/A,しる,しる,Biết,
 知恵,vocab,56,"知,恵",N/A,N/A,N/A,N/A,ちえ,ちえ,Trí Tuệ,
 知的,vocab,12,"知,的",N/A,N/A,N/A,N/A,ちてき,ちてき,Trí Tuệ,
+知能,vocab,50,"知,能",N/A,N/A,N/A,N/A,ちのう,ちのう,Trí Thông Minh,
 知識,vocab,32,"知,識",N/A,N/A,N/A,N/A,ちしき,ちしき,Tri Thức,
 短い,vocab,7,短,N/A,N/A,N/A,N/A,みじかい,みじかい,Ngắn,
 短刀,vocab,7,"短,刀",N/A,N/A,N/A,N/A,たんとう,たんとう,Đoản Đao,Dao Găm
@@ -5965,7 +5977,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 稼働,vocab,59,"稼,働",N/A,N/A,N/A,N/A,かどう,かどう,Hoạt Động,Vận Hành
 稽古,vocab,68,"稽,古",N/A,N/A,N/A,N/A,けいこ,けいこ,Luyện Tập,
 積む,vocab,35,積,N/A,N/A,N/A,N/A,つむ,つむ,Tích Lũy,Chồng Chất
-積もる,vocab,35,積,N/A,N/A,N/A,N/A,つもる,つもる,Tích Tụ,
+積もる,vocab,35,積,N/A,N/A,N/A,N/A,つもる,つもる,Tích Tụ,Tích
 積極的,vocab,63,"積,極,的",N/A,N/A,N/A,N/A,せっきょくてき,せっきょくてき,Tích Cực,
 穏やか,vocab,70,穏,N/A,N/A,N/A,N/A,おだやか,おだやか,Yên Ổn,Điềm Đạm
 穴,vocab,6,穴,N/A,N/A,N/A,N/A,あな,あな,Lỗ,
@@ -6092,7 +6104,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 素直,vocab,21,"素,直",N/A,N/A,N/A,N/A,すなお,すなお,Thẳng Thắn,Thật Lòng
 素質,vocab,21,"素,質",N/A,N/A,N/A,N/A,そしつ,そしつ,Tố Chất,
 素麺,vocab,50,"素,麺",N/A,N/A,N/A,N/A,そうめん,そうめん,Soumen,
-索引,vocab,38,"索,引",N/A,N/A,N/A,N/A,さくいん,さくいん,Index,Chỉ Mục
+索引,vocab,38,"索,引",N/A,N/A,N/A,N/A,さくいん,さくいん,Chỉ Mục,Index
 紫,vocab,65,紫,N/A,N/A,N/A,N/A,むらさき,むらさき,Tím,
 紫外線,vocab,65,"紫,外,線",N/A,N/A,N/A,N/A,しがいせん,しがいせん,Tia UV,"Tia Cực Tím, Tia Tử Ngoại"
 細い,vocab,53,細,N/A,N/A,N/A,N/A,ほそい,ほそい,Mỏng,
@@ -6216,7 +6228,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 置き忘れる,vocab,28,"置,忘",N/A,N/A,N/A,N/A,おきわすれる,おきわすれる,Để Quên,Bỏ Quên
 置く,vocab,28,置,N/A,N/A,N/A,N/A,おく,おく,Đặt,Để
 罰,vocab,33,罰,N/A,N/A,N/A,N/A,ばつ,ばつ,Hình Phạt,
-罰金,vocab,33,"罰,金",N/A,N/A,N/A,N/A,ばっきん,ばっきん,Tiền Phạt,
+罰金,vocab,33,"罰,金",N/A,N/A,N/A,N/A,ばっきん,ばっきん,Tiền Phạt,Phạt Tiền
 署名,vocab,12,"署,名",N/A,N/A,N/A,N/A,しょめい,しょめい,Ký Tên,Chữ Ký
 羊,vocab,15,羊,N/A,N/A,N/A,N/A,ひつじ,ひつじ,Cừu,
 羊毛,vocab,15,"羊,毛",N/A,N/A,N/A,N/A,ようもう,ようもう,Lông Cừu,
@@ -6302,6 +6314,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 胡椒,vocab,37,"胡,椒",N/A,N/A,N/A,N/A,こしょう,こしょう,Hạt Tiêu,Tiêu
 胡瓜,vocab,37,"胡,瓜",N/A,N/A,N/A,N/A,きゅうり,きゅうり,Dưa Chuột,
 胸,vocab,55,胸,N/A,N/A,N/A,N/A,むね,むね,Ngực,
+胸焼け,vocab,62,"胸,焼",N/A,N/A,N/A,N/A,むねやけ,むねやけ,Ợ Nóng,
 能力,vocab,10,"能,力",N/A,N/A,N/A,N/A,のうりょく,のうりょく,Năng Lực,
 脂,vocab,60,脂,N/A,N/A,N/A,N/A,あぶら,あぶら,Mỡ,
 脂肪,vocab,60,"脂,肪",N/A,N/A,N/A,N/A,しぼう,しぼう,Mỡ,
@@ -6333,7 +6346,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 腫れる,vocab,67,腫,N/A,N/A,N/A,N/A,はれる,はれる,Sưng,
 腰,vocab,35,腰,N/A,N/A,N/A,N/A,こし,こし,Hông,Lưng Dưới
 腰掛ける,vocab,35,"腰,掛",N/A,N/A,N/A,N/A,こしかける,こしかける,Ngồi,
-腰痛,vocab,35,"腰,痛",N/A,N/A,N/A,N/A,ようつう,ようつう,Đau Hông,
+腰痛,vocab,35,"腰,痛",N/A,N/A,N/A,N/A,ようつう,ようつう,Đau Hông,Đau Lưng Dưới
 腸,vocab,50,腸,N/A,N/A,N/A,N/A,ちょう,ちょう,Ruột,
 腹,vocab,23,腹,N/A,N/A,N/A,N/A,はら,はら,Bụng,
 腹減った,vocab,24,"腹,減",N/A,N/A,N/A,N/A,はらへった,はらへった,Đói,Đói Bụng
@@ -6549,7 +6562,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 街道,vocab,19,"街,道",N/A,N/A,N/A,N/A,かいどう,かいどう,Đường Chính,"Phố Chính, Đường Cái Quan, Con Đường"
 衛星,vocab,26,"衛,星",N/A,N/A,N/A,N/A,えいせい,えいせい,Vệ Tinh,
 衛生,vocab,26,"衛,生",N/A,N/A,N/A,N/A,えいせい,えいせい,Vệ Sinh,
-衝動,vocab,44,"衝,動",N/A,N/A,N/A,N/A,しょうどう,しょうどう,Shoudou,Hành Động Bốc Đồng
+衝動,vocab,44,"衝,動",N/A,N/A,N/A,N/A,しょうどう,しょうどう,HDBD,Hành Động Bốc Đồng
 衝撃,vocab,44,"衝,撃",N/A,N/A,N/A,N/A,しょうげき,しょうげき,Sốc,
 衝突,vocab,44,"衝,突",N/A,N/A,N/A,N/A,しょうとつ,しょうとつ,Va Chạm,
 衣,vocab,16,衣,N/A,N/A,N/A,N/A,ころも,ころも,Lớp Ngoài,Quần Áo
@@ -6660,7 +6673,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 観察,vocab,40,"観,察",N/A,N/A,N/A,N/A,かんさつ,かんさつ,Quan Sát,
 観念,vocab,41,"観,念",N/A,N/A,N/A,N/A,かんねん,かんねん,Quan Niệm,
 観測,vocab,60,"観,測",N/A,N/A,N/A,N/A,かんそく,かんそく,Quan Trắc,Quan Sát
-観覧車,vocab,40,"観,覧,車",N/A,N/A,N/A,N/A,かんらんしゃ,かんらんしゃ,Kanransha,Vòng Quay Mặt Trời
+観覧車,vocab,40,"観,覧,車",N/A,N/A,N/A,N/A,かんらんしゃ,かんらんしゃ,VQMT,Vòng Quay Mặt Trời
 角,vocab,9,角,N/A,N/A,N/A,N/A,かど,"かど, つの",Góc,Sừng
 角度,vocab,12,"角,度",N/A,N/A,N/A,N/A,かくど,かくど,Góc,"Góc Độ, Giác Độ"
 解く,vocab,10,解,N/A,N/A,N/A,N/A,とく,とく,Giải,
@@ -6715,7 +6728,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 許す,vocab,19,許,N/A,N/A,N/A,N/A,ゆるす,ゆるす,Cho Phép,"Bỏ Qua, Tha"
 許可,vocab,19,"許,可",N/A,N/A,N/A,N/A,きょか,きょか,Cho Phép,
 許諾,vocab,48,"許,諾",N/A,N/A,N/A,N/A,きょだく,きょだく,Cho Phép,
-訳,vocab,60,訳,N/A,N/A,N/A,N/A,わけ,わけ,Wake,"Lý Do, Nghĩa"
+訳,vocab,60,訳,N/A,N/A,N/A,N/A,わけ,わけ,Lý Do,"Nghĩa, Cớ"
 訳す,vocab,60,訳,N/A,N/A,N/A,N/A,やくす,やくす,Dịch,
 訴える,vocab,62,訴,N/A,N/A,N/A,N/A,うったえる,うったえる,Kiện,
 訴訟,vocab,62,"訴,訟",N/A,N/A,N/A,N/A,そしょう,そしょう,Tố Tụng,
@@ -6830,7 +6843,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 豪雪,vocab,68,"豪,雪",N/A,N/A,N/A,N/A,ごうせつ,ごうせつ,Tuyết Dày,
 貝,vocab,40,貝,N/A,N/A,N/A,N/A,かい,かい,Sò,"Ngao, Hến, Trai"
 貝殻,vocab,40,"貝,殻",N/A,N/A,N/A,N/A,かいがら,かいがら,Vỏ Sò,
-貝類,vocab,40,"貝,類",N/A,N/A,N/A,N/A,かいるい,かいるい,Kairui,Động Vật Có Vỏ
+魚介類,vocab,40,"魚,介,類",N/A,N/A,N/A,N/A,ぎょかいるい,ぎょかいるい,Hải Sản,
 負かす,vocab,19,負,N/A,N/A,N/A,N/A,まかす,まかす,Đánh Bại,
 負ける,vocab,19,負,N/A,N/A,N/A,N/A,まける,まける,Thua,
 負んぶ,vocab,20,負,N/A,N/A,N/A,N/A,おんぶ,おんぶ,Cõng,Phụ Thuộc
@@ -6993,7 +7006,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 農民,vocab,27,"農,民",N/A,N/A,N/A,N/A,のうみん,のうみん,Nông Dân,
 農耕,vocab,55,"農,耕",N/A,N/A,N/A,N/A,のうこう,のうこう,Trồng Trọt,
 辺,vocab,34,辺,N/A,N/A,N/A,N/A,へん,へん,Cạnh,Khu Vực
-辺り,vocab,34,辺,N/A,N/A,N/A,N/A,あたり,あたり,Lân Cận,
+辺り,vocab,34,辺,N/A,N/A,N/A,N/A,あたり,あたり,Lân Cận,Xung Quanh
 込む,vocab,26,込,N/A,N/A,N/A,N/A,こむ,こむ,Đông Đúc,
 込める,vocab,26,込,N/A,N/A,N/A,N/A,こめる,こめる,Cho Vào,Nạp
 辿り着く,vocab,39,"辿,着",N/A,N/A,N/A,N/A,たどりつく,たどりつく,Đến Được,Đến Tận
@@ -7042,6 +7055,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 逆,vocab,38,逆,N/A,N/A,N/A,N/A,ぎゃく,ぎゃく,Ngược,
 逆さ,vocab,38,逆,N/A,N/A,N/A,N/A,さかさ,さかさ,Ngược,
 逆らう,vocab,38,逆,N/A,N/A,N/A,N/A,さからう,さからう,Làm Trái,Chống Đối
+逆転,vocab,38,"逆,転",N/A,N/A,N/A,N/A,ぎゃくてん,ぎゃくてん,Xoay Ngược,"Lật Ngược, Đảo Ngược"
 透き通る,vocab,56,"透,通",N/A,N/A,N/A,N/A,すきとおる,すきとおる,Trong Suốt,
 透明,vocab,56,"透,明",N/A,N/A,N/A,N/A,とうめい,とうめい,Trong Suốt,
 途中,vocab,55,"途,中",N/A,N/A,N/A,N/A,とちゅう,とちゅう,Giữa Đường,Giữa Chừng
@@ -7105,7 +7119,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 過半数,vocab,31,"過,半,数",N/A,N/A,N/A,N/A,かはんすう,かはんすう,Đa Số,
 過去,vocab,31,"過,去",N/A,N/A,N/A,N/A,かこ,かこ,Quá Khứ,
 過敏,vocab,57,"過,敏",N/A,N/A,N/A,N/A,かびん,かびん,Nhạy Cảm,
-過疎化,vocab,65,"過,疎,化",N/A,N/A,N/A,N/A,かそか,かそか,Kasoka,Suy Giảm Dân Số
+過疎化,vocab,65,"過,疎,化",N/A,N/A,N/A,N/A,かそか,かそか,SGDS,Suy Giảm Dân Số
 過程,vocab,31,"過,程",N/A,N/A,N/A,N/A,かてい,かてい,Quá Trình,
 過酷,vocab,68,"過,酷",N/A,N/A,N/A,N/A,かこく,かこく,Khắc Nghiệt,
 道,vocab,7,道,N/A,N/A,N/A,N/A,みち,みち,Đường,
@@ -7115,7 +7129,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 道路,vocab,32,"道,路",N/A,N/A,N/A,N/A,どうろ,どうろ,Đường,
 達する,vocab,16,達,N/A,N/A,N/A,N/A,たっする,たっする,Đạt,
 達磨,vocab,70,"達,磨",N/A,N/A,N/A,N/A,だるま,だるま,Daruma,
-違う,vocab,26,違,N/A,N/A,N/A,N/A,ちがう,ちがう,Khác,
+違う,vocab,26,違,N/A,N/A,N/A,N/A,ちがう,ちがう,Khác,"Sai, Không Phải"
 違反,vocab,26,"違,反",N/A,N/A,N/A,N/A,いはん,いはん,Vi Phạm,
 違和感,vocab,53,"違,和,感",N/A,N/A,N/A,N/A,いわかん,いわかん,Hơi Lạ,Cảm Giác Sai Sai
 遠い,vocab,28,遠,N/A,N/A,N/A,N/A,とおい,とおい,Xa,
@@ -7125,6 +7139,8 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 遠足,vocab,28,"遠,足",N/A,N/A,N/A,N/A,えんそく,えんそく,Tham Quan,Chuyến Đi Tham Quan
 遠隔,vocab,65,"遠,隔",N/A,N/A,N/A,N/A,えんかく,えんかく,Xa,Từ Xa
 遣る,vocab,51,遣,N/A,N/A,N/A,N/A,やる,やる,Làm,
+遥か,vocab,64,遥,N/A,N/A,N/A,N/A,はるか,はるか,Xa Xôi,Xa Xưa
+遥かに,vocab,64,遥,N/A,N/A,N/A,N/A,はるかに,はるかに,Hơn Hẳn,
 適する,vocab,40,適,N/A,N/A,N/A,N/A,てきする,てきする,Thích Hợp,Phù Hợp
 適切,vocab,40,"適,切",N/A,N/A,N/A,N/A,てきせつ,てきせつ,Thích Hợp,
 適当,vocab,40,"適,当",N/A,N/A,N/A,N/A,てきとう,てきとう,Thích Hợp,"Phù Hợp, Hời Hợt, Bừa"
@@ -7234,7 +7250,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 鉢巻,vocab,50,"鉢,巻",N/A,N/A,N/A,N/A,はちまき,はちまき,Hachimaki,
 鉢植え,vocab,50,"鉢,植",N/A,N/A,N/A,N/A,はちうえ,はちうえ,Chậu Cây,
 鉱山,vocab,51,"鉱,山",N/A,N/A,N/A,N/A,こうざん,こうざん,Mỏ,
-鉱業,vocab,51,"鉱,業",N/A,N/A,N/A,N/A,こうぎょう,こうぎょう,Kougyou,Công Nghiệp Khai Khoáng
+鉱業,vocab,51,"鉱,業",N/A,N/A,N/A,N/A,こうぎょう,こうぎょう,CNKK,Công Nghiệp Khai Khoáng
 鉱物,vocab,51,"鉱,物",N/A,N/A,N/A,N/A,こうぶつ,こうぶつ,Khoáng Vật,
 銀,vocab,26,銀,N/A,N/A,N/A,N/A,ぎん,ぎん,Bạc,
 銀河,vocab,26,"銀,河",N/A,N/A,N/A,N/A,ぎんが,ぎんが,Thiên Hà,Ngân Hà
@@ -7389,7 +7405,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 雷雨,vocab,67,"雷,雨",N/A,N/A,N/A,N/A,らいう,らいう,Lôi Vũ,"Dông Bão, Mưa Dông"
 電卓,vocab,29,"電,卓",N/A,N/A,N/A,N/A,でんたく,でんたく,MTCT,Máy Tính Cầm Tay
 電柱,vocab,29,"電,柱",N/A,N/A,N/A,N/A,でんちゅう,でんちゅう,Cột Điện,
-電気,vocab,14,"電,気",N/A,N/A,N/A,N/A,でんき,でんき,Điện,
+電気,vocab,14,"電,気",N/A,N/A,N/A,N/A,でんき,でんき,Điện,Đèn
 電気柵,vocab,53,"電,気,柵",N/A,N/A,N/A,N/A,でんきさく,でんきさく,Hàng Rào Điện,
 電池,vocab,20,"電,池",N/A,N/A,N/A,N/A,でんち,でんち,Pin,
 電波,vocab,34,"電,波",N/A,N/A,N/A,N/A,でんぱ,でんぱ,Sóng,"Sóng Điện Thoại, Sóng Vô Tuyến"
@@ -7466,7 +7482,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 頬っぺた,vocab,54,頬,N/A,N/A,N/A,N/A,ほっぺた,ほっぺた,Má,
 頭,vocab,35,頭,N/A,N/A,N/A,N/A,あたま,あたま,Đầu,
 頭痛,vocab,35,"頭,痛",N/A,N/A,N/A,N/A,ずつう,ずつう,Đau Đầu,
-頭脳,vocab,35,"頭,脳",N/A,N/A,N/A,N/A,ずのう,ずのう,Bộ Não,Đầu Óc
+頭脳,vocab,35,"頭,脳",N/A,N/A,N/A,N/A,ずのう,ずのう,Bộ Não,"Đầu Não, Đầu Óc"
 頷く,vocab,66,頷,N/A,N/A,N/A,N/A,うなずく,うなずく,Gật Đầu,
 頻りに,vocab,48,頻,N/A,N/A,N/A,N/A,しきりに,しきりに,Liên Tục,
 頻度,vocab,48,"頻,度",N/A,N/A,N/A,N/A,ひんど,ひんど,Tần Suất,
@@ -7492,9 +7508,9 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 風車,vocab,58,"風,車",N/A,N/A,N/A,N/A,ふうしゃ,"ふうしゃ, かざぐるま",Cối Xay Gió,Chong Chóng
 風邪,vocab,31,"風,邪",N/A,N/A,N/A,N/A,かぜ,かぜ,Cảm Lạnh,Cảm
 風邪薬,vocab,31,"風,邪,薬",N/A,N/A,N/A,N/A,かぜぐすり,かぜぐすり,Thuốc Cảm,
-飛ばす,vocab,35,飛,N/A,N/A,N/A,N/A,とばす,とばす,Làm Bay,
+飛ばす,vocab,35,飛,N/A,N/A,N/A,N/A,とばす,とばす,Làm Bay,"Bỏ Qua, Thổi Bay"
 飛ぶ,vocab,35,飛,N/A,N/A,N/A,N/A,とぶ,とぶ,Bay,
-飛行機,vocab,35,"飛,行,機",N/A,N/A,N/A,N/A,ひこうき,ひこうき,Máy Bay,
+飛行機,vocab,35,"飛,行,機",N/A,N/A,N/A,N/A,ひこうき,ひこうき,Máy Bay,Phi Cơ
 飛躍,vocab,47,"飛,躍",N/A,N/A,N/A,N/A,ひやく,ひやく,Nhảy Vọt,"Đột Phá, Bước Tiến"
 食う,vocab,14,食,N/A,N/A,N/A,N/A,くう,くう,Ăn,
 食べる,vocab,14,食,N/A,N/A,N/A,N/A,たべる,たべる,Ăn,
@@ -7514,6 +7530,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 飯,vocab,22,飯,N/A,N/A,N/A,N/A,めし,めし,Cơm,Bữa Ăn
 飲み放題,vocab,21,"飲,放,題",N/A,N/A,N/A,N/A,のみほうだい,のみほうだい,Uống Thỏa Thích,
 飲み物,vocab,16,"飲,物",N/A,N/A,N/A,N/A,のみもの,のみもの,Đồ Uống,
+飲み込む,vocab,62,"飲,込",N/A,N/A,N/A,N/A,のみこむ,のみこむ,Nuốt,Nuốt Chửng
 飲む,vocab,16,飲,N/A,N/A,N/A,N/A,のむ,のむ,Uống,
 飲酒,vocab,16,"飲,酒",N/A,N/A,N/A,N/A,いんしゅ,いんしゅ,Uống Rượu,
 飲酒運転,vocab,19,"飲,酒,運,転",N/A,N/A,N/A,N/A,いんしゅうんてん,いんしゅうんてん,LXKS,"Lái Xe Khi Say, Uống Rượu Lái Xe"
@@ -7551,7 +7568,7 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 馴染む,vocab,62,"馴,染",N/A,N/A,N/A,N/A,なじむ,なじむ,Quen,Hòa Nhập
 馴鹿,vocab,62,"馴,鹿",N/A,N/A,N/A,N/A,となかい,となかい,Tuần Lộc,
 駄洒落,vocab,46,"駄,洒,落",N/A,N/A,N/A,N/A,だじゃれ,だじゃれ,Chơi Chữ,
-駄目,vocab,46,"駄,目",N/A,N/A,N/A,N/A,だめ,だめ,Dame,"Không Được, Không Ổn"
+駄目,vocab,46,"駄,目",N/A,N/A,N/A,N/A,だめ,だめ,Không Được,Không Ổn
 駄菓子屋,vocab,46,"駄,菓,子,屋",N/A,N/A,N/A,N/A,だがしや,だがしや,Tiệm Bánh Kẹo,
 駅,vocab,20,駅,N/A,N/A,N/A,N/A,えき,えき,Ga,
 駅前,vocab,20,"駅,前",N/A,N/A,N/A,N/A,えきまえ,えきまえ,Trước Ga,
@@ -7633,3 +7650,26 @@ L,bushu,4,N/A,N/A,N/A,N/A,N/A,N/A,N/A,Ống Hút,
 鼻歌,vocab,14,"鼻,歌",N/A,N/A,N/A,N/A,はなうた,はなうた,Hát Thầm,
 鼻水,vocab,6,"鼻,水",N/A,N/A,N/A,N/A,はなみず,はなみず,Nước Mũi,Chảy Nước Mũi
 鼻血,vocab,25,"鼻,血",N/A,N/A,N/A,N/A,はなぢ,はなぢ,Máu Mũi,Chảy Máu Mũi
+帰還,vocab,69,"帰,還",N/A,N/A,N/A,N/A,きかん,きかん,Trở Về,Quay Trở Lại
+甲斐性,vocab,35,"甲,斐,性",N/A,N/A,N/A,N/A,かいしょう,かいしょう,Khả Năng,"Điều Kiện, Tài Chính"
+お見舞い,vocab,53,"見,舞",N/A,N/A,N/A,N/A,おみまい,おみまい,Thăm Hỏi,Thăm Bệnh
+後日,vocab,54,"後,日",N/A,N/A,N/A,N/A,ごじつ,"ごじつ, ごにち",Ngày Khác,
+明々後日,vocab,54,"明,々,後,日",N/A,N/A,N/A,N/A,しあさって,しあさって,Ngày Kìa,Ba Ngày Sau
+徳用,vocab,55,"徳,用",N/A,N/A,N/A,N/A,とくよう,とくよう,Tiết Kiệm,
+振り返る,vocab,69,"振,返",N/A,N/A,N/A,N/A,ふりかえる,ふりかえる,Ngoảnh Lại,Nhìn Lại
+招待状,vocab,55,"招,待,状",N/A,N/A,N/A,N/A,しょうたいじょう,しょうたいじょう,Thiệp Mời,
+本格的,vocab,56,"本,格,的",N/A,N/A,N/A,N/A,ほんかくてき,ほんかくてき,Bài Bản,"Nghiêm Chỉnh, Thực Sự"
+名作,vocab,15,"名,作",N/A,N/A,N/A,N/A,めいさく,めいさく,Danh Tác,Tác Phẩm Nổi Tiếng
+貧弱,vocab,57,"貧,弱",N/A,N/A,N/A,N/A,ひんじゃく,ひんじゃく,Gầy Yếu,Nghèo Nàn
+救援,vocab,59,"救,援",N/A,N/A,N/A,N/A,きゅうえん,きゅうえん,Cứu Trợ,Ứng Cứu
+救済,vocab,59,"救,済",N/A,N/A,N/A,N/A,きゅうさい,きゅうさい,Cứu Trợ,Trợ Giúp
+色欲,vocab,58,"色,欲",N/A,N/A,N/A,N/A,しきよく,しきよく,Sắc Dục,Ham Muốn Tình Dục
+強引,vocab,56,"強,引",N/A,N/A,N/A,N/A,ごういん,ごういん,Bắt,"Ép, Cưỡng Chế"
+交尾,vocab,57,"交,尾",N/A,N/A,N/A,N/A,こうび,こうび,Giao Phối,
+滑稽,vocab,68,"滑,稽",N/A,N/A,N/A,N/A,こっけい,こっけい,Lố Bịch,Đáng Cười
+禁忌,vocab,55,"禁,忌",N/A,N/A,N/A,N/A,きんき,きんき,Cấm Kỵ,
+～回忌,vocab,55,"回,忌",N/A,N/A,N/A,N/A,かいき,かいき,Kaiki,
+恒常的,vocab,60,"恒,常,的",N/A,N/A,N/A,N/A,こうじょうてき,こうじょうてき,Thường Xuyên,Không Đổi
+恒例,vocab,60,"恒,例",N/A,N/A,N/A,N/A,こうれい,こうれい,Thường Lệ,
+恒久,vocab,60,"恒,久",N/A,N/A,N/A,N/A,こうきゅう,こうきゅう,Lâu Dài,Vĩnh Viễn
+月賦,vocab,61,"月,賦",N/A,N/A,N/A,N/A,げっぷ,げっぷ,Trả Góp,
