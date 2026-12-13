@@ -1,5 +1,10 @@
 ## Các cập nhật của website Mainichi Kanji
 
+#### 13/12/2026
+
+- Cải thiện front page
+- Cập nhật nội dung của một số thẻ. Finalize kanji.
+
 #### 03/12/2026
 
 - Cải thiện front page và authentication flow
